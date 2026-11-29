@@ -1,6 +1,6 @@
 # Lung Cancer Detection: from lung tissue images
 
-**Live app:** [lung-cancer-detection-application.streamlit.app](https://lung-cancer-detection-application.streamlit.app/) · **Notebook and project folder:** [AIOPS-Portfolio-Projects](https://github.com/ahmadhassan-aiops/AIOPS-Portfolio-Projects/tree/main/4.%20Computer%20Vision%20Projects/Lung%20Cancer%20Detection)
+**Live app:** [lung-tissue-cancer-detection.streamlit.app](https://lung-tissue-cancer-detection.streamlit.app/) · **Notebook and project folder:** [AIOPS-Portfolio-Projects](https://github.com/ahmadhassan-aiops/AIOPS-Portfolio-Projects/tree/main/4.%20Computer%20Vision%20Projects/Lung%20Cancer%20Detection)
 
 Lung Cancer Detection, by **Ahmad Hassan** (AI Engineer), reads a square tile of H&E-stained lung tissue as **benign tissue,
 adenocarcinoma or squamous cell carcinoma**, shows how sure it is, and highlights where in the tile the evidence sits.
