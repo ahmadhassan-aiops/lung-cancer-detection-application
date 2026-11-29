@@ -1,0 +1,6 @@
+*.parquet binary
+*.joblib binary
+*.txt text eol=lf
+*.onnx binary
+*.npy binary
+*.jpg binary

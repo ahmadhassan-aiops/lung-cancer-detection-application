@@ -1,0 +1,2189 @@
+filename,photo,label,pred,confidence,p_Adenocarcinoma,p_Benign tissue,p_Squamous cell carcinoma
+lungaca1498.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9893,0.9893,0.0025,0.0083
+lungaca180.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9939,0.9939,0.0022,0.0038
+lungaca2276.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0007,0.0012
+lungaca2641.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.0018,0.004
+lungaca2759.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.003,0.0029
+lungaca2886.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9928,0.9928,0.0024,0.0048
+lungaca291.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.993,0.993,0.0019,0.0051
+lungaca3010.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0018,0.0019
+lungaca3484.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9973,0.9973,0.0012,0.0014
+lungaca3545.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9785,0.9785,0.0028,0.0187
+lungaca3599.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9782,0.9782,0.0015,0.0203
+lungaca3960.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9927,0.9927,0.0024,0.0049
+lungaca3961.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.003,0.0029
+lungaca4620.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9964,0.9964,0.0013,0.0023
+lungaca4621.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.0007,0.0019
+lungaca4798.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9904,0.9904,0.0019,0.0077
+lungaca4913.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.0021,0.0038
+lungaca773.jpeg,507,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.003,0.0029
+lungaca1241.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9964,0.9964,0.0018,0.0019
+lungaca150.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.0026,0.0008
+lungaca151.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0022,0.0007
+lungaca1533.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0022,0.0025
+lungaca1891.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9973,0.9973,0.0018,0.001
+lungaca1957.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.0019,0.0007
+lungaca2378.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0028,0.001
+lungaca2686.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0025,0.0018
+lungaca2919.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.0018,0.0015
+lungaca3331.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0026,0.002
+lungaca398.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0025,0.0018
+lungaca4002.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0018,0.0025
+lungaca4183.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0014,0.0032
+lungaca4239.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0014,0.0016
+lungaca4477.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.0027,0.0007
+lungaca456.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9936,0.9936,0.0018,0.0046
+lungaca4886.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0028,0.0016
+lungaca4996.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9959,0.9959,0.0017,0.0025
+lungaca515.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9959,0.9959,0.0012,0.0028
+lungaca632.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0028,0.001
+lungaca690.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0019,0.0025
+lungaca745.jpeg,520,Adenocarcinoma,Adenocarcinoma,0.995,0.995,0.0031,0.0018
+lungaca1088.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9922,0.9922,0.0022,0.0057
+lungaca13.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9905,0.9905,0.003,0.0065
+lungaca1435.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9919,0.9919,0.0042,0.0038
+lungaca1678.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9931,0.9931,0.0022,0.0047
+lungaca2033.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9898,0.9898,0.0029,0.0073
+lungaca2632.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9883,0.9883,0.0047,0.007
+lungaca2881.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9901,0.9901,0.0054,0.0044
+lungaca3238.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9889,0.9889,0.0028,0.0083
+lungaca3239.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9877,0.9877,0.0036,0.0087
+lungaca3652.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9847,0.9847,0.0065,0.0088
+lungaca3653.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9886,0.9886,0.0042,0.0071
+lungaca4079.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.0041,0.002
+lungaca4080.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.991,0.991,0.0036,0.0053
+lungaca4374.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9909,0.9909,0.0034,0.0058
+lungaca4435.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.99,0.99,0.0055,0.0045
+lungaca4436.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0025,0.0012
+lungaca4492.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9881,0.9881,0.0064,0.0055
+lungaca4854.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0036,0.0039
+lungaca766.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9867,0.9867,0.0057,0.0075
+lungaca819.jpeg,526,Adenocarcinoma,Adenocarcinoma,0.9886,0.9886,0.0042,0.0071
+lungaca1109.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9543,0.9543,0.0048,0.041
+lungaca1278.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.861,0.861,0.0176,0.1215
+lungaca1512.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.8529,0.8529,0.005,0.1421
+lungaca1513.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.8991,0.8991,0.0111,0.0897
+lungaca1805.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.8829,0.8829,0.016,0.1011
+lungaca2173.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9867,0.9867,0.002,0.0113
+lungaca2174.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9774,0.9774,0.0095,0.0131
+lungaca2294.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0033,0.0042
+lungaca2350.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9841,0.9841,0.0025,0.0134
+lungaca2351.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9013,0.9013,0.0118,0.0869
+lungaca2420.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9863,0.9863,0.0044,0.0093
+lungaca248.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9787,0.9787,0.0038,0.0174
+lungaca3260.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9858,0.9858,0.005,0.0092
+lungaca3502.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0015,0.0022
+lungaca3734.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9891,0.9891,0.002,0.009
+lungaca3920.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.89,0.89,0.0041,0.1059
+lungaca4096.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0024,0.0031
+lungaca4215.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9895,0.9895,0.0038,0.0068
+lungaca4216.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9585,0.9585,0.0023,0.0391
+lungaca4760.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.8829,0.8829,0.016,0.1011
+lungaca4761.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9423,0.9423,0.0046,0.0531
+lungaca4762.jpeg,527,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0015,0.0022
+lungaca1515.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.9084,0.9084,0.0084,0.0832
+lungaca1998.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.5866,0.4011,0.0123,0.5866
+lungaca2422.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.8718,0.1195,0.0087,0.8718
+lungaca2659.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.5712,0.5712,0.0129,0.4159
+lungaca2660.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.8502,0.1421,0.0077,0.8502
+lungaca2724.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.9046,0.0887,0.0067,0.9046
+lungaca2841.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.6682,0.6682,0.0097,0.3221
+lungaca3024.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.8573,0.1361,0.0066,0.8573
+lungaca313.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.5728,0.4215,0.0057,0.5728
+lungaca3863.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.9349,0.9349,0.0082,0.0569
+lungaca4040.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.5464,0.4493,0.0043,0.5464
+lungaca4335.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.8094,0.1815,0.0091,0.8094
+lungaca4336.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.5198,0.4674,0.0128,0.5198
+lungaca4576.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.5149,0.5149,0.0073,0.4778
+lungaca4634.jpeg,543,Adenocarcinoma,Squamous cell carcinoma,0.7356,0.2535,0.0109,0.7356
+lungaca4979.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.8275,0.8275,0.0092,0.1634
+lungaca673.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.8991,0.8991,0.0081,0.0928
+lungaca895.jpeg,543,Adenocarcinoma,Adenocarcinoma,0.8194,0.8194,0.0161,0.1645
+lungaca12.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9921,0.9921,0.0041,0.0038
+lungaca1200.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9901,0.9901,0.0071,0.0028
+lungaca1555.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.986,0.986,0.011,0.0031
+lungaca1911.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.989,0.989,0.0085,0.0025
+lungaca1973.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0042,0.0016
+lungaca2209.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.0031,0.0018
+lungaca222.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.0038,0.0016
+lungaca225.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0045,0.002
+lungaca2330.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9936,0.9936,0.005,0.0014
+lungaca2455.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0045,0.001
+lungaca2704.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9959,0.9959,0.0029,0.0012
+lungaca2748.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9933,0.9933,0.0033,0.0034
+lungaca2749.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0035,0.003
+lungaca2750.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.995,0.995,0.0036,0.0014
+lungaca283.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9927,0.9927,0.0045,0.0028
+lungaca2879.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0025,0.001
+lungaca3002.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0049,0.0026
+lungaca3107.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9959,0.9959,0.0029,0.0012
+lungaca3237.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0025,0.001
+lungaca3293.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0035,0.003
+lungaca3354.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9933,0.9933,0.0042,0.0025
+lungaca3355.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.004,0.0009
+lungaca3538.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9927,0.9927,0.0052,0.0021
+lungaca3596.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.0036,0.0012
+lungaca3710.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9924,0.9924,0.0062,0.0014
+lungaca4078.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9905,0.9905,0.0065,0.0031
+lungaca4141.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.993,0.993,0.0036,0.0034
+lungaca4194.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0031,0.001
+lungaca4372.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9921,0.9921,0.0044,0.0035
+lungaca4373.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.005,0.0025
+lungaca4490.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.0039,0.002
+lungaca471.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0049,0.0026
+lungaca4853.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9964,0.9964,0.0017,0.0018
+lungaca4965.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9904,0.9904,0.0068,0.0029
+lungaca528.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9895,0.9895,0.0071,0.0034
+lungaca652.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.989,0.989,0.0057,0.0054
+lungaca764.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.005,0.0024
+lungaca765.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0041,0.0024
+lungaca816.jpeg,554,Adenocarcinoma,Adenocarcinoma,0.9928,0.9928,0.0053,0.0019
+lungaca1226.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.0019,0.0008
+lungaca132.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.991,0.991,0.0061,0.0029
+lungaca133.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0026,0.0013
+lungaca1639.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0027,0.0017
+lungaca2001.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.002,0.0009
+lungaca2426.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0025,0.001
+lungaca2959.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0025,0.001
+lungaca2960.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0029,0.0018
+lungaca2961.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0029,0.0011
+lungaca3316.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0035,0.0022
+lungaca3377.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.0027,0.0007
+lungaca3506.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0025,0.0012
+lungaca3680.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.995,0.995,0.0029,0.0021
+lungaca3681.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0049,0.0026
+lungaca3984.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0027,0.0012
+lungaca4403.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9968,0.9968,0.0017,0.0015
+lungaca4458.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0029,0.001
+lungaca496.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9927,0.9927,0.0049,0.0023
+lungaca552.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0019,0.0005
+lungaca731.jpeg,558,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0031,0.0014
+lungaca1011.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0036,0.0004
+lungaca1063.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.003,0.0009
+lungaca1110.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9876,0.9876,0.009,0.0034
+lungaca1397.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9907,0.9907,0.0068,0.0025
+lungaca1455.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.0044,0.0015
+lungaca1517.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0044,0.001
+lungaca1752.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0028,0.0012
+lungaca1868.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9924,0.9924,0.0061,0.0016
+lungaca2059.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.99,0.99,0.0078,0.0021
+lungaca2176.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.0047,0.0016
+lungaca2177.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9899,0.9899,0.0075,0.0026
+lungaca2236.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9929,0.9929,0.0057,0.0014
+lungaca2296.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.0036,0.0012
+lungaca2538.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9943,0.9943,0.0042,0.0014
+lungaca2661.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0039,0.0015
+lungaca2843.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9897,0.9897,0.0078,0.0025
+lungaca3374.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9915,0.9915,0.0065,0.002
+lungaca3564.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9897,0.9897,0.0077,0.0026
+lungaca3565.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0036,0.0004
+lungaca3621.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9933,0.9933,0.005,0.0017
+lungaca3738.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0029,0.0014
+lungaca378.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9918,0.9918,0.0062,0.002
+lungaca379.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9911,0.9911,0.0066,0.0023
+lungaca4162.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0032,0.0009
+lungaca4699.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0044,0.001
+lungaca69.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9908,0.9908,0.0074,0.0018
+lungaca70.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9914,0.9914,0.0066,0.0019
+lungaca954.jpeg,563,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0034,0.0012
+lungaca1828.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.936,0.936,0.0019,0.0621
+lungaca2440.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9848,0.9848,0.0029,0.0123
+lungaca2555.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.986,0.986,0.0049,0.0091
+lungaca3217.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9737,0.9737,0.0032,0.0232
+lungaca3273.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9848,0.9848,0.0041,0.0111
+lungaca3274.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9768,0.9768,0.0025,0.0207
+lungaca333.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9848,0.9848,0.0041,0.0111
+lungaca395.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9862,0.9862,0.0023,0.0115
+lungaca4000.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9878,0.9878,0.0041,0.0081
+lungaca4237.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9835,0.9835,0.0034,0.0131
+lungaca4289.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9861,0.9861,0.0039,0.0101
+lungaca4416.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9835,0.9835,0.0042,0.0123
+lungaca454.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9904,0.9904,0.0034,0.0062
+lungaca4593.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9894,0.9894,0.0031,0.0075
+lungaca4652.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9862,0.9862,0.0036,0.0102
+lungaca572.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9816,0.9816,0.0028,0.0156
+lungaca689.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.9828,0.9828,0.0048,0.0123
+lungaca854.jpeg,564,Adenocarcinoma,Adenocarcinoma,0.969,0.969,0.003,0.028
+lungaca1232.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9875,0.9875,0.001,0.0115
+lungaca1764.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.0011,0.0042
+lungaca1815.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9955,0.9955,0.001,0.0035
+lungaca1882.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.0003,0.0018
+lungaca205.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0004,0.0013
+lungaca2243.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.0003,0.0014
+lungaca2489.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0006,0.0042
+lungaca2787.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9838,0.9838,0.0006,0.0156
+lungaca2788.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9955,0.9955,0.001,0.0035
+lungaca2850.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9909,0.9909,0.0006,0.0085
+lungaca3078.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0005,0.0048
+lungaca323.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.001,0.0052
+lungaca3691.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9855,0.9855,0.0004,0.0141
+lungaca385.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0007,0.0013
+lungaca3873.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.0008,0.0039
+lungaca3989.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9959,0.9959,0.0003,0.0038
+lungaca4047.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0005,0.0034
+lungaca4579.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0005,0.0024
+lungaca4827.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0005,0.006
+lungaca679.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9914,0.9914,0.0011,0.0074
+lungaca75.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.999,0.999,0.0003,0.0007
+lungaca794.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0007,0.0013
+lungaca848.jpeg,577,Adenocarcinoma,Adenocarcinoma,0.9875,0.9875,0.001,0.0115
+lungaca1137.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9078,0.9078,0.0022,0.09
+lungaca1197.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9178,0.9178,0.0036,0.0787
+lungaca1198.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9671,0.9671,0.0028,0.0302
+lungaca1312.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.973,0.973,0.0011,0.0258
+lungaca1369.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9907,0.9907,0.0021,0.0072
+lungaca175.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9933,0.9933,0.0028,0.0039
+lungaca2513.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9404,0.9404,0.0016,0.058
+lungaca282.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9476,0.9476,0.0034,0.049
+lungaca2876.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.973,0.973,0.0011,0.0258
+lungaca2877.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.002,0.0041
+lungaca3000.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.7365,0.7365,0.0024,0.2611
+lungaca3055.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.001,0.0024
+lungaca3407.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9933,0.9933,0.0022,0.0044
+lungaca3408.jpeg,580,Adenocarcinoma,Squamous cell carcinoma,0.7791,0.2175,0.0034,0.7791
+lungaca3537.jpeg,580,Adenocarcinoma,Squamous cell carcinoma,0.6109,0.386,0.0031,0.6109
+lungaca3595.jpeg,580,Adenocarcinoma,Squamous cell carcinoma,0.5748,0.4223,0.003,0.5748
+lungaca3651.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.6031,0.6031,0.0022,0.3947
+lungaca3947.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9355,0.9355,0.0017,0.0628
+lungaca4307.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9918,0.9918,0.0024,0.0058
+lungaca4433.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.7908,0.7908,0.0042,0.205
+lungaca4795.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.9106,0.9106,0.0033,0.0861
+lungaca4963.jpeg,580,Adenocarcinoma,Squamous cell carcinoma,0.691,0.3039,0.0051,0.691
+lungaca4964.jpeg,580,Adenocarcinoma,Adenocarcinoma,0.7174,0.7174,0.003,0.2796
+lungaca1415.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9932,0.9932,0.0011,0.0057
+lungaca1657.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.001,0.0038
+lungaca1658.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0011,0.0033
+lungaca1718.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9798,0.9798,0.0012,0.019
+lungaca1892.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9917,0.9917,0.0016,0.0067
+lungaca2136.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9628,0.9628,0.0026,0.0346
+lungaca2192.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9562,0.9562,0.0024,0.0414
+lungaca2193.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9944,0.9944,0.0007,0.0049
+lungaca2315.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9786,0.9786,0.003,0.0184
+lungaca2496.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9491,0.9491,0.0028,0.0481
+lungaca3088.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9941,0.9941,0.0006,0.0053
+lungaca3276.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9802,0.9802,0.0017,0.0182
+lungaca3579.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.0014,0.0021
+lungaca3819.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9859,0.9859,0.0015,0.0125
+lungaca3881.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9515,0.9515,0.002,0.0465
+lungaca4185.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.0005,0.0021
+lungaca4291.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0007,0.0059
+lungaca4420.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9944,0.9944,0.0009,0.0047
+lungaca457.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9527,0.9527,0.0046,0.0426
+lungaca691.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.001,0.0043
+lungaca89.jpeg,593,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.0009,0.0017
+lungaca1050.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.0024,0.0009
+lungaca1143.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0013,0.0003
+lungaca1262.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0031,0.0012
+lungaca177.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9978,0.9978,0.0015,0.0007
+lungaca1793.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0027,0.0017
+lungaca2212.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0036,0.001
+lungaca2334.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.0015,0.0007
+lungaca2460.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.0042,0.002
+lungaca2638.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.0033,0.0016
+lungaca2706.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0027,0.001
+lungaca3656.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0013,0.0012
+lungaca3955.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.003,0.0008
+lungaca4196.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.0022,0.0012
+lungaca4311.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.0034,0.0019
+lungaca4380.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0025,0.0015
+lungaca4498.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0015,0.0023
+lungaca4618.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.0014,0.002
+lungaca4910.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9926,0.9926,0.0041,0.0033
+lungaca4966.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0013,0.0003
+lungaca53.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.0019,0.003
+lungaca655.jpeg,594,Adenocarcinoma,Adenocarcinoma,0.997,0.997,0.0023,0.0007
+lungaca1060.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.5363,0.4591,0.0046,0.5363
+lungaca1107.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.9321,0.0657,0.0022,0.9321
+lungaca1221.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.9861,0.0128,0.0011,0.9861
+lungaca1277.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.7756,0.7756,0.005,0.2194
+lungaca1329.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.8031,0.1942,0.0027,0.8031
+lungaca1390.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.594,0.4028,0.0032,0.594
+lungaca1636.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.862,0.862,0.0022,0.1358
+lungaca1930.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.7387,0.2598,0.0015,0.7387
+lungaca1931.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.8416,0.8416,0.0025,0.1559
+lungaca194.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.7274,0.7274,0.0019,0.2707
+lungaca2055.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.754,0.2435,0.0025,0.754
+lungaca2169.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.9226,0.9226,0.0015,0.0758
+lungaca24.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.8585,0.134,0.0074,0.8585
+lungaca2477.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.6736,0.3247,0.0017,0.6736
+lungaca2773.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.7815,0.7815,0.0024,0.2161
+lungaca3128.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.5887,0.4066,0.0048,0.5887
+lungaca3257.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.9226,0.9226,0.0015,0.0758
+lungaca3562.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.7705,0.2271,0.0024,0.7705
+lungaca3918.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.9687,0.9687,0.0019,0.0294
+lungaca4037.jpeg,598,Adenocarcinoma,Adenocarcinoma,0.8667,0.8667,0.0027,0.1306
+lungaca4872.jpeg,598,Adenocarcinoma,Squamous cell carcinoma,0.924,0.0741,0.0018,0.924
+lungaca1044.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0016,0.0009
+lungaca1199.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.0018,0.0008
+lungaca1370.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9977,0.9977,0.0014,0.0009
+lungaca1433.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0012,0.0007
+lungaca1729.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0018,0.0005
+lungaca1972.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9975,0.9975,0.0017,0.0008
+lungaca2208.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.998,0.998,0.0014,0.0005
+lungaca2631.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9968,0.9968,0.002,0.0012
+lungaca2703.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0011,0.0008
+lungaca2818.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.0015,0.0006
+lungaca2819.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9958,0.9958,0.0032,0.001
+lungaca3292.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.994,0.994,0.0041,0.0019
+lungaca351.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0012,0.0004
+lungaca3895.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9955,0.9955,0.0033,0.0012
+lungaca3948.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.997,0.997,0.0021,0.0009
+lungaca4489.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.997,0.997,0.002,0.001
+lungaca4616.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9977,0.9977,0.0014,0.0009
+lungaca4673.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0018,0.0005
+lungaca48.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9986,0.9986,0.0008,0.0005
+lungaca869.jpeg,605,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.0012,0.0006
+lungaca103.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.602,0.602,0.0018,0.3962
+lungaca1426.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.8427,0.8427,0.0017,0.1556
+lungaca1671.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9773,0.9773,0.0013,0.0214
+lungaca1900.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9128,0.9128,0.0045,0.0827
+lungaca2147.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9325,0.9325,0.002,0.0655
+lungaca3400.jpeg,608,Adenocarcinoma,Squamous cell carcinoma,0.507,0.4893,0.0037,0.507
+lungaca4249.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9535,0.9535,0.0009,0.0455
+lungaca4300.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.0007,0.004
+lungaca4603.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.6793,0.6793,0.0027,0.3181
+lungaca4788.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9447,0.9447,0.0012,0.0541
+lungaca700.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9887,0.9887,0.0008,0.0105
+lungaca807.jpeg,608,Adenocarcinoma,Adenocarcinoma,0.9928,0.9928,0.0006,0.0066
+lungaca1085.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9944,0.9944,0.0037,0.0019
+lungaca1428.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9918,0.9918,0.0056,0.0026
+lungaca1429.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.998,0.998,0.0016,0.0004
+lungaca169.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0029,0.0014
+lungaca1726.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0019,0.0005
+lungaca2091.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9987,0.9987,0.0011,0.0002
+lungaca2394.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.0014,0.0003
+lungaca2572.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0035,0.0011
+lungaca2629.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9929,0.9929,0.0046,0.0026
+lungaca2813.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.994,0.994,0.0035,0.0025
+lungaca2929.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9899,0.9899,0.0064,0.0036
+lungaca2996.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0033,0.0021
+lungaca3051.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0027,0.0008
+lungaca3171.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9911,0.9911,0.0053,0.0036
+lungaca3346.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0015,0.0009
+lungaca3347.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0032,0.0011
+lungaca4072.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0032,0.0022
+lungaca4073.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9987,0.9987,0.0011,1e-04
+lungaca4133.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0016,0.0013
+lungaca4134.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.002,0.0014
+lungaca4549.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0038,0.0017
+lungaca4729.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9905,0.9905,0.0061,0.0033
+lungaca4730.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0036,0.0029
+lungaca4849.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9931,0.9931,0.0042,0.0028
+lungaca586.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9937,0.9937,0.0042,0.0021
+lungaca704.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0018,0.0006
+lungaca758.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0025,0.001
+lungaca867.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0032,0.0022
+lungaca9.jpeg,609,Adenocarcinoma,Adenocarcinoma,0.9977,0.9977,0.0017,0.0006
+lungaca1131.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.8785,0.8785,0.0038,0.1177
+lungaca160.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.9766,0.9766,0.0029,0.0206
+lungaca2201.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.9348,0.9348,0.0047,0.0605
+lungaca2202.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.9347,0.9347,0.0046,0.0608
+lungaca2987.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.897,0.897,0.0062,0.0969
+lungaca3096.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.9396,0.9396,0.0038,0.0566
+lungaca3161.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.8785,0.8785,0.0038,0.1177
+lungaca3285.jpeg,612,Adenocarcinoma,Squamous cell carcinoma,0.961,0.0383,0.0007,0.961
+lungaca3526.jpeg,612,Adenocarcinoma,Squamous cell carcinoma,0.9573,0.0421,0.0006,0.9573
+lungaca4125.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.9391,0.9391,0.0055,0.0554
+lungaca4600.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.7691,0.7691,0.0078,0.2231
+lungaca4724.jpeg,612,Adenocarcinoma,Adenocarcinoma,0.9687,0.9687,0.0021,0.0293
+lungaca4842.jpeg,612,Adenocarcinoma,Squamous cell carcinoma,0.9806,0.019,0.0004,0.9806
+lungaca698.jpeg,612,Adenocarcinoma,Squamous cell carcinoma,0.9704,0.0291,0.0006,0.9704
+lungaca1243.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9934,0.9934,0.0006,0.0061
+lungaca1357.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.0006,0.0042
+lungaca1417.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0005,0.0024
+lungaca1476.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9922,0.9922,0.0008,0.0069
+lungaca154.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0003,0.0021
+lungaca1959.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.0004,0.0012
+lungaca2140.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.0016,0.0033
+lungaca2256.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.0009,0.0008
+lungaca2560.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9931,0.9931,0.0021,0.0048
+lungaca3045.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.002,0.0019
+lungaca3090.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0013,0.0062
+lungaca3392.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9964,0.9964,0.001,0.0026
+lungaca3583.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.998,0.998,0.0015,0.0005
+lungaca4359.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9978,0.9978,0.001,0.0012
+lungaca4421.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9975,0.9975,0.0006,0.0018
+lungaca4541.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.001,0.0043
+lungaca4658.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0021,0.0017
+lungaca4719.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.993,0.993,0.0014,0.0057
+lungaca636.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9975,0.9975,0.0006,0.0018
+lungaca693.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0006,0.001
+lungaca802.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.993,0.993,0.0014,0.0057
+lungaca803.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0008,0.0038
+lungaca973.jpeg,622,Adenocarcinoma,Adenocarcinoma,0.9855,0.9855,0.0011,0.0134
+lungaca1020.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0008,0.0029
+lungaca1178.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0014,0.0033
+lungaca1468.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9939,0.9939,0.0012,0.005
+lungaca1592.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9975,0.9975,0.0006,0.0019
+lungaca1647.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9924,0.9924,0.0005,0.0071
+lungaca1648.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.001,0.0007
+lungaca1649.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0008,0.0011
+lungaca1821.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0017,0.0038
+lungaca1884.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.0012,0.0009
+lungaca2490.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.001,0.0008
+lungaca256.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9978,0.9978,0.0012,0.0009
+lungaca2610.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0012,0.0025
+lungaca3082.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0012,0.0031
+lungaca3143.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0017,0.0038
+lungaca3144.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.0009,0.001
+lungaca3570.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0009,0.0028
+lungaca3810.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9951,0.9951,0.0015,0.0035
+lungaca3811.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9884,0.9884,0.0014,0.0102
+lungaca3876.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9955,0.9955,0.0007,0.0038
+lungaca4052.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0009,0.003
+lungaca4352.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0013,0.0023
+lungaca4710.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0014,0.0044
+lungaca624.jpeg,627,Adenocarcinoma,Adenocarcinoma,0.9904,0.9904,0.0009,0.0087
+lungaca1810.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.004,0.0008
+lungaca1874.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9895,0.9895,0.0094,0.0011
+lungaca2071.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9905,0.9905,0.0073,0.0022
+lungaca2181.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9861,0.9861,0.0099,0.0039
+lungaca2667.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0052,0.0007
+lungaca2781.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.0052,0.001
+lungaca3075.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0034,0.0004
+lungaca319.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9784,0.9784,0.0196,0.002
+lungaca320.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0029,0.0018
+lungaca3509.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0033,0.0006
+lungaca3510.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9923,0.9923,0.0032,0.0045
+lungaca3683.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0033,0.0004
+lungaca3804.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.992,0.992,0.0038,0.0043
+lungaca3926.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0028,0.0011
+lungaca4280.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9953,0.9953,0.0043,0.0004
+lungaca440.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9891,0.9891,0.0098,0.0011
+lungaca4461.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0033,0.0004
+lungaca4770.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0048,0.0007
+lungaca789.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.995,0.995,0.0038,0.0012
+lungaca900.jpeg,635,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0047,0.0007
+lungaca1077.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9328,0.9328,0.0046,0.0625
+lungaca1239.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9347,0.9347,0.0039,0.0614
+lungaca1655.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9705,0.9705,0.0024,0.0271
+lungaca2188.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9101,0.9101,0.0023,0.0875
+lungaca2248.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9719,0.9719,0.0009,0.0272
+lungaca2614.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9348,0.9348,0.0034,0.0618
+lungaca2857.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9692,0.9692,0.0052,0.0256
+lungaca2916.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9743,0.9743,0.0016,0.0241
+lungaca3462.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9256,0.9256,0.0017,0.0727
+lungaca3817.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9715,0.9715,0.0012,0.0273
+lungaca3996.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9204,0.9204,0.0015,0.0781
+lungaca4474.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9822,0.9822,0.0015,0.0163
+lungaca4777.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.9347,0.9347,0.0039,0.0614
+lungaca743.jpeg,636,Adenocarcinoma,Adenocarcinoma,0.7878,0.7878,0.0036,0.2086
+lungaca1151.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0016,0.0003
+lungaca1208.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9936,0.9936,0.0052,0.0012
+lungaca1619.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9702,0.9702,0.0082,0.0216
+lungaca234.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9587,0.9587,0.0097,0.0316
+lungaca3244.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9356,0.9356,0.008,0.0563
+lungaca3300.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0036,0.001
+lungaca3720.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9969,0.9969,0.0025,0.0007
+lungaca3784.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9906,0.9906,0.0066,0.0028
+lungaca423.jpeg,655,Adenocarcinoma,Squamous cell carcinoma,0.8384,0.111,0.0506,0.8384
+lungaca4564.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9936,0.9936,0.0052,0.0012
+lungaca4565.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9826,0.9826,0.0087,0.0087
+lungaca4916.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9009,0.9009,0.0132,0.0859
+lungaca4917.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9752,0.9752,0.0088,0.016
+lungaca56.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9392,0.9392,0.0108,0.05
+lungaca827.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9656,0.9656,0.0134,0.021
+lungaca940.jpeg,655,Adenocarcinoma,Adenocarcinoma,0.9898,0.9898,0.0058,0.0044
+lungaca1079.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0015,0.0009
+lungaca1184.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9889,0.9889,0.0042,0.0069
+lungaca1539.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9871,0.9871,0.0017,0.0111
+lungaca2086.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9925,0.9925,0.0016,0.0059
+lungaca2742.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9928,0.9928,0.002,0.0052
+lungaca3158.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9837,0.9837,0.002,0.0143
+lungaca3224.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9914,0.9914,0.0023,0.0063
+lungaca340.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9883,0.9883,0.0015,0.0102
+lungaca3885.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9777,0.9777,0.0026,0.0197
+lungaca3940.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9714,0.9714,0.0034,0.0252
+lungaca4423.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9584,0.9584,0.0038,0.0378
+lungaca4483.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.991,0.991,0.0022,0.0069
+lungaca4599.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.0013,0.004
+lungaca4659.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9866,0.9866,0.0036,0.0099
+lungaca4840.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9837,0.9837,0.002,0.0143
+lungaca4895.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0032,0.0025
+lungaca4999.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9939,0.9939,0.0022,0.0039
+lungaca5000.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9883,0.9883,0.0042,0.0075
+lungaca921.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.9816,0.9816,0.002,0.0164
+lungaca975.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.979,0.979,0.0021,0.0188
+lungaca98.jpeg,657,Adenocarcinoma,Adenocarcinoma,0.992,0.992,0.0025,0.0055
+lungaca1147.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9907,0.9907,0.0073,0.002
+lungaca1564.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9855,0.9855,0.0112,0.0033
+lungaca179.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9912,0.9912,0.0049,0.0039
+lungaca1917.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9714,0.9714,0.0105,0.0181
+lungaca1976.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9929,0.9929,0.0039,0.0032
+lungaca2156.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9868,0.9868,0.0058,0.0073
+lungaca3007.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9908,0.9908,0.0064,0.0027
+lungaca3008.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9937,0.9937,0.0032,0.003
+lungaca3417.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9912,0.9912,0.0051,0.0037
+lungaca3598.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.002,0.0029
+lungaca3958.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9935,0.9935,0.0019,0.0046
+lungaca4197.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9869,0.9869,0.0052,0.0079
+lungaca4383.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.8295,0.8295,0.1606,0.0099
+lungaca4440.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9968,0.9968,0.0012,0.002
+lungaca4501.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9858,0.9858,0.0044,0.0098
+lungaca4859.jpeg,663,Adenocarcinoma,Adenocarcinoma,0.9955,0.9955,0.0022,0.0023
+lungaca1210.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9988,0.9988,0.0007,0.0005
+lungaca1211.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9886,0.9886,0.0006,0.0108
+lungaca1320.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0018,0.0028
+lungaca1444.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9989,0.9989,0.0006,0.0006
+lungaca2216.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9977,0.9977,0.0007,0.0015
+lungaca2279.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9986,0.9986,0.0009,0.0005
+lungaca2406.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.001,0.0011
+lungaca3116.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9972,0.9972,0.0005,0.0023
+lungaca3247.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9949,0.9949,0.0021,0.003
+lungaca3360.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.0008,0.001
+lungaca365.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9948,0.9948,0.0032,0.0019
+lungaca3963.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0011,0.0008
+lungaca4087.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9886,0.9886,0.0006,0.0108
+lungaca4150.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9958,0.9958,0.0016,0.0026
+lungaca425.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9987,0.9987,0.0009,0.0004
+lungaca4623.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.999,0.999,0.0003,0.0006
+lungaca4686.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0007,0.001
+lungaca880.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.993,0.993,0.0003,0.0067
+lungaca942.jpeg,666,Adenocarcinoma,Adenocarcinoma,0.968,0.968,0.0008,0.0312
+lungaca114.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9973,0.9973,0.0019,0.0008
+lungaca115.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.001,0.0009
+lungaca1569.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.995,0.995,0.0017,0.0033
+lungaca1740.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0016,0.0003
+lungaca181.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9974,0.9974,0.002,0.0006
+lungaca1919.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9977,0.9977,0.0016,0.0007
+lungaca2105.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9977,0.9977,0.0014,0.0009
+lungaca232.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0016,0.0003
+lungaca2583.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9972,0.9972,0.0019,0.0009
+lungaca2644.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0015,0.0009
+lungaca3183.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9978,0.9978,0.001,0.0012
+lungaca3485.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9989,0.9989,0.0006,0.0005
+lungaca4971.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9936,0.9936,0.0042,0.0022
+lungaca55.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0039,0.0019
+lungaca656.jpeg,685,Adenocarcinoma,Adenocarcinoma,0.9978,0.9978,0.0009,0.0012
+lungaca1568.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9972,0.9972,0.0026,0.0003
+lungaca3059.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0028,0.0009
+lungaca363.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0028,0.0009
+lungaca3905.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.997,0.997,0.0028,0.0002
+lungaca4146.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0022,0.0002
+lungaca4266.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9943,0.9943,0.0039,0.0017
+lungaca4503.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9972,0.9972,0.0022,0.0006
+lungaca4504.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9889,0.9889,0.0064,0.0047
+lungaca4799.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0028,0.0009
+lungaca532.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9905,0.9905,0.0038,0.0056
+lungaca596.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0029,0.0009
+lungaca714.jpeg,693,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0011,0.0006
+lungaca1055.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9986,0.9986,0.001,0.0004
+lungaca1384.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0049,0.0005
+lungaca1506.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9975,0.9975,0.0016,0.0009
+lungaca1630.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0042,0.0004
+lungaca1700.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0016,0.0003
+lungaca2223.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.0014,0.0003
+lungaca3430.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9984,0.9984,0.0013,0.0003
+lungaca3431.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9969,0.9969,0.0028,0.0004
+lungaca3497.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9986,0.9986,0.0011,0.0003
+lungaca3727.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9918,0.9918,0.0069,0.0013
+lungaca3791.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9969,0.9969,0.0028,0.0004
+lungaca4572.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0041,0.0005
+lungaca4925.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0034,0.0007
+lungaca542.jpeg,694,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.0017,0.0004
+lungaca100.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9952,0.9952,0.0033,0.0014
+lungaca1128.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9958,0.9958,0.0018,0.0023
+lungaca1544.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0026,0.0013
+lungaca1605.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9969,0.9969,0.0022,0.0009
+lungaca2501.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0031,0.0012
+lungaca2563.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9958,0.9958,0.0018,0.0024
+lungaca2623.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0032,0.0022
+lungaca2690.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0014,0.0021
+lungaca3587.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9937,0.9937,0.0039,0.0024
+lungaca4062.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0025,0.0012
+lungaca4245.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9969,0.9969,0.0022,0.0009
+lungaca4542.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9983,0.9983,0.0014,0.0003
+lungaca4841.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0028,0.0011
+lungaca4896.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.997,0.997,0.002,0.001
+lungaca751.jpeg,697,Adenocarcinoma,Adenocarcinoma,0.9985,0.9985,0.001,0.0005
+lungaca119.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9921,0.9921,0.002,0.0058
+lungaca1212.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9662,0.9662,0.0029,0.0309
+lungaca1621.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9934,0.9934,0.0016,0.005
+lungaca1799.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9812,0.9812,0.0015,0.0174
+lungaca1922.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9736,0.9736,0.0023,0.0241
+lungaca2217.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9869,0.9869,0.0021,0.011
+lungaca2218.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9897,0.9897,0.0035,0.0068
+lungaca2280.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9669,0.9669,0.002,0.0311
+lungaca2519.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9734,0.9734,0.0026,0.024
+lungaca2584.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9821,0.9821,0.0015,0.0164
+lungaca2585.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9774,0.9774,0.0028,0.0198
+lungaca2890.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9926,0.9926,0.0013,0.0062
+lungaca3061.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9934,0.9934,0.0015,0.0051
+lungaca3421.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9897,0.9897,0.0018,0.0085
+lungaca4389.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9225,0.9225,0.0027,0.0748
+lungaca4744.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9858,0.9858,0.0045,0.0097
+lungaca720.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9604,0.9604,0.0017,0.0379
+lungaca775.jpeg,708,Adenocarcinoma,Adenocarcinoma,0.9939,0.9939,0.0022,0.0038
+lungaca1157.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9885,0.9885,0.0042,0.0073
+lungaca2525.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9942,0.9942,0.0022,0.0036
+lungaca298.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9161,0.9161,0.0018,0.0821
+lungaca3252.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9917,0.9917,0.0007,0.0077
+lungaca3555.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9783,0.9783,0.0014,0.0204
+lungaca3666.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.8463,0.8463,0.0038,0.1499
+lungaca4028.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9888,0.9888,0.0025,0.0088
+lungaca4029.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9847,0.9847,0.0011,0.0143
+lungaca4154.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9928,0.9928,0.0031,0.0041
+lungaca4155.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9628,0.9628,0.0071,0.03
+lungaca4449.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9846,0.9846,0.0035,0.0119
+lungaca663.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9822,0.9822,0.0028,0.0149
+lungaca883.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.9788,0.9788,0.0013,0.0199
+lungaca948.jpeg,709,Adenocarcinoma,Adenocarcinoma,0.8411,0.8411,0.002,0.1569
+lungaca1482.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9882,0.9882,0.0007,0.0112
+lungaca1838.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.0005,0.0028
+lungaca1839.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.999,0.999,0.0003,0.0006
+lungaca217.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.0006,0.0012
+lungaca2320.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9917,0.9917,0.0006,0.0077
+lungaca2503.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9583,0.9583,0.0016,0.0401
+lungaca2866.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9909,0.9909,0.001,0.008
+lungaca3.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9985,0.9985,0.0006,0.001
+lungaca3226.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9986,0.9986,0.0004,0.0011
+lungaca3284.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0008,0.0016
+lungaca4124.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9979,0.9979,0.0004,0.0017
+lungaca4363.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9905,0.9905,0.0006,0.0088
+lungaca4723.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.0008,0.0016
+lungaca4783.jpeg,716,Adenocarcinoma,Adenocarcinoma,0.9917,0.9917,0.0006,0.0077
+lungaca1746.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9638,0.9638,0.0028,0.0333
+lungaca2115.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9918,0.9918,0.0025,0.0057
+lungaca2168.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9532,0.9532,0.0027,0.0441
+lungaca242.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9872,0.9872,0.0013,0.0115
+lungaca2950.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9624,0.9624,0.0026,0.0351
+lungaca303.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9899,0.9899,0.0014,0.0086
+lungaca3127.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9827,0.9827,0.0024,0.0148
+lungaca3433.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9756,0.9756,0.0026,0.0217
+lungaca3669.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.994,0.994,0.0011,0.005
+lungaca3670.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9872,0.9872,0.003,0.0098
+lungaca3795.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9778,0.9778,0.0014,0.0208
+lungaca4157.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9623,0.9623,0.0021,0.0356
+lungaca4158.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9886,0.9886,0.002,0.0094
+lungaca4269.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9922,0.9922,0.0018,0.0059
+lungaca4811.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9782,0.9782,0.0015,0.0203
+lungaca4812.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9768,0.9768,0.0013,0.0219
+lungaca666.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.991,0.991,0.0017,0.0073
+lungaca950.jpeg,720,Adenocarcinoma,Adenocarcinoma,0.9542,0.9542,0.0028,0.0431
+lungaca1006.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0032,0.0012
+lungaca1007.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9973,0.9973,0.0009,0.0018
+lungaca126.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0024,0.0005
+lungaca127.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.002,0.0008
+lungaca1389.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9944,0.9944,0.0041,0.0016
+lungaca1579.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.0047,0.0014
+lungaca1702.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9938,0.9938,0.0042,0.0019
+lungaca1864.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.002,0.0004
+lungaca1990.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.004,0.0015
+lungaca23.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9944,0.9944,0.0041,0.0016
+lungaca2772.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0028,0.0015
+lungaca3198.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9978,0.9978,0.0016,0.0006
+lungaca3309.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9945,0.9945,0.0038,0.0016
+lungaca3369.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9976,0.9976,0.002,0.0004
+lungaca3500.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9946,0.9946,0.0038,0.0016
+lungaca3501.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9949,0.9949,0.0022,0.003
+lungaca3798.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9948,0.9948,0.0043,0.0009
+lungaca3977.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9949,0.9949,0.0036,0.0015
+lungaca4034.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9954,0.9954,0.0028,0.0018
+lungaca4159.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9927,0.9927,0.0054,0.0019
+lungaca779.jpeg,734,Adenocarcinoma,Adenocarcinoma,0.9959,0.9959,0.0019,0.0022
+lungaca1021.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9962,0.9962,0.0024,0.0014
+lungaca1234.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9986,0.9986,0.001,0.0004
+lungaca1289.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9961,0.9961,0.0025,0.0014
+lungaca1290.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0015,0.0014
+lungaca1410.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.997,0.997,0.0018,0.0011
+lungaca1469.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0017,0.002
+lungaca1713.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9964,0.9964,0.002,0.0017
+lungaca2077.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9965,0.9965,0.0013,0.0022
+lungaca2246.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9987,0.9987,0.001,0.0003
+lungaca2548.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9966,0.9966,0.002,0.0014
+lungaca257.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.0013,0.0006
+lungaca2735.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9919,0.9919,0.0031,0.005
+lungaca3040.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.996,0.996,0.0006,0.0035
+lungaca3145.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.002,0.0013
+lungaca3327.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9957,0.9957,0.0024,0.002
+lungaca3519.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9981,0.9981,0.0012,0.0007
+lungaca3812.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9936,0.9936,0.0022,0.0041
+lungaca4177.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9971,0.9971,0.0015,0.0014
+lungaca4284.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9982,0.9982,0.0012,0.0006
+lungaca4410.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9968,0.9968,0.0018,0.0014
+lungaca4468.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9989,0.9989,0.0007,0.0003
+lungaca504.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9972,0.9972,0.001,0.0019
+lungaca570.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9967,0.9967,0.0018,0.0015
+lungaca626.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9972,0.9972,0.001,0.0019
+lungaca685.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9937,0.9937,0.0019,0.0044
+lungaca850.jpeg,741,Adenocarcinoma,Adenocarcinoma,0.9956,0.9956,0.0013,0.0032
+lungaca1471.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9963,0.9963,0.0022,0.0015
+lungaca213.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.0041,0.0012
+lungaca2249.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9908,0.9908,0.0061,0.003
+lungaca2618.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9947,0.9947,0.0042,0.001
+lungaca3330.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9927,0.9927,0.0051,0.0022
+lungaca4414.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9949,0.9949,0.0039,0.0012
+lungaca452.jpeg,748,Adenocarcinoma,Adenocarcinoma,0.9921,0.9921,0.0051,0.0028
+lungn1043.jpeg,750,Benign tissue,Benign tissue,0.9927,0.003,0.9927,0.0043
+lungn1156.jpeg,750,Benign tissue,Benign tissue,0.9968,0.0013,0.9968,0.0019
+lungn1220.jpeg,750,Benign tissue,Benign tissue,0.9952,0.0022,0.9952,0.0027
+lungn1340.jpeg,750,Benign tissue,Benign tissue,0.9963,0.0012,0.9963,0.0025
+lungn1468.jpeg,750,Benign tissue,Benign tissue,0.9971,0.0013,0.9971,0.0016
+lungn1828.jpeg,750,Benign tissue,Benign tissue,0.9956,0.0018,0.9956,0.0026
+lungn2084.jpeg,750,Benign tissue,Benign tissue,0.9944,0.0019,0.9944,0.0036
+lungn2139.jpeg,750,Benign tissue,Benign tissue,0.9965,0.0011,0.9965,0.0024
+lungn2443.jpeg,750,Benign tissue,Benign tissue,0.9952,0.0023,0.9952,0.0025
+lungn248.jpeg,750,Benign tissue,Benign tissue,0.9964,0.0017,0.9964,0.0019
+lungn2501.jpeg,750,Benign tissue,Benign tissue,0.9936,0.0028,0.9936,0.0035
+lungn3396.jpeg,750,Benign tissue,Benign tissue,0.9929,0.0012,0.9929,0.0059
+lungn3520.jpeg,750,Benign tissue,Benign tissue,0.9955,0.0015,0.9955,0.003
+lungn3644.jpeg,750,Benign tissue,Benign tissue,0.9948,0.0014,0.9948,0.0039
+lungn3704.jpeg,750,Benign tissue,Benign tissue,0.9963,0.0013,0.9963,0.0024
+lungn3760.jpeg,750,Benign tissue,Benign tissue,0.9953,0.0017,0.9953,0.003
+lungn3888.jpeg,750,Benign tissue,Benign tissue,0.9902,0.0018,0.9902,0.008
+lungn4057.jpeg,750,Benign tissue,Benign tissue,0.9951,0.0014,0.9951,0.0035
+lungn4295.jpeg,750,Benign tissue,Benign tissue,0.9937,0.0021,0.9937,0.0042
+lungn4896.jpeg,750,Benign tissue,Benign tissue,0.9934,0.0016,0.9934,0.005
+lungn4959.jpeg,750,Benign tissue,Benign tissue,0.9952,0.0016,0.9952,0.0031
+lungn730.jpeg,750,Benign tissue,Benign tissue,0.9947,0.0024,0.9947,0.0029
+lungn1086.jpeg,755,Benign tissue,Benign tissue,0.9974,0.0011,0.9974,0.0015
+lungn1313.jpeg,755,Benign tissue,Benign tissue,0.9947,0.0025,0.9947,0.0028
+lungn1564.jpeg,755,Benign tissue,Benign tissue,0.9959,0.0017,0.9959,0.0024
+lungn1682.jpeg,755,Benign tissue,Benign tissue,0.9937,0.0022,0.9937,0.004
+lungn1683.jpeg,755,Benign tissue,Benign tissue,0.9947,0.0025,0.9947,0.0028
+lungn2048.jpeg,755,Benign tissue,Benign tissue,0.9948,0.0022,0.9948,0.003
+lungn2413.jpeg,755,Benign tissue,Benign tissue,0.9924,0.0027,0.9924,0.0049
+lungn2536.jpeg,755,Benign tissue,Benign tissue,0.9917,0.0021,0.9917,0.0062
+lungn2890.jpeg,755,Benign tissue,Benign tissue,0.9966,0.0016,0.9966,0.0018
+lungn3798.jpeg,755,Benign tissue,Benign tissue,0.9962,0.0016,0.9962,0.0022
+lungn4268.jpeg,755,Benign tissue,Benign tissue,0.9945,0.0019,0.9945,0.0036
+lungn4569.jpeg,755,Benign tissue,Benign tissue,0.9952,0.0017,0.9952,0.0031
+lungn4682.jpeg,755,Benign tissue,Benign tissue,0.9937,0.0026,0.9937,0.0037
+lungn4744.jpeg,755,Benign tissue,Benign tissue,0.9885,0.0023,0.9885,0.0092
+lungn654.jpeg,755,Benign tissue,Benign tissue,0.9944,0.0028,0.9944,0.0029
+lungn1087.jpeg,757,Benign tissue,Benign tissue,0.9969,0.0026,0.9969,0.0006
+lungn1135.jpeg,757,Benign tissue,Benign tissue,0.9969,0.0026,0.9969,0.0006
+lungn1257.jpeg,757,Benign tissue,Benign tissue,0.9955,0.0025,0.9955,0.002
+lungn1258.jpeg,757,Benign tissue,Benign tissue,0.9949,0.0032,0.9949,0.0019
+lungn1315.jpeg,757,Benign tissue,Benign tissue,0.9953,0.003,0.9953,0.0017
+lungn1444.jpeg,757,Benign tissue,Benign tissue,0.9938,0.0034,0.9938,0.0028
+lungn1923.jpeg,757,Benign tissue,Benign tissue,0.9971,0.0014,0.9971,0.0015
+lungn1992.jpeg,757,Benign tissue,Benign tissue,0.998,0.0009,0.998,0.0011
+lungn2537.jpeg,757,Benign tissue,Benign tissue,0.9949,0.0031,0.9949,0.002
+lungn2891.jpeg,757,Benign tissue,Benign tissue,0.9952,0.0026,0.9952,0.0023
+lungn3199.jpeg,757,Benign tissue,Benign tissue,0.9938,0.0032,0.9938,0.0031
+lungn3319.jpeg,757,Benign tissue,Benign tissue,0.9954,0.0026,0.9954,0.0019
+lungn3372.jpeg,757,Benign tissue,Benign tissue,0.9957,0.0024,0.9957,0.0019
+lungn3498.jpeg,757,Benign tissue,Benign tissue,0.9954,0.0026,0.9954,0.0019
+lungn357.jpeg,757,Benign tissue,Benign tissue,0.9938,0.0032,0.9938,0.0031
+lungn3737.jpeg,757,Benign tissue,Benign tissue,0.9973,0.0015,0.9973,0.0012
+lungn3919.jpeg,757,Benign tissue,Benign tissue,0.9927,0.004,0.9927,0.0033
+lungn4153.jpeg,757,Benign tissue,Benign tissue,0.998,0.0009,0.998,0.0011
+lungn4212.jpeg,757,Benign tissue,Benign tissue,0.9979,0.0011,0.9979,0.001
+lungn4456.jpeg,757,Benign tissue,Benign tissue,0.9964,0.0021,0.9964,0.0015
+lungn465.jpeg,757,Benign tissue,Benign tissue,0.9975,0.0017,0.9975,0.0008
+lungn4684.jpeg,757,Benign tissue,Benign tissue,0.9961,0.002,0.9961,0.0019
+lungn4807.jpeg,757,Benign tissue,Benign tissue,0.9985,0.0009,0.9985,0.0006
+lungn598.jpeg,757,Benign tissue,Benign tissue,0.9952,0.0025,0.9952,0.0023
+lungn655.jpeg,757,Benign tissue,Benign tissue,0.9967,0.0019,0.9967,0.0014
+lungn768.jpeg,757,Benign tissue,Benign tissue,0.9963,0.0019,0.9963,0.0017
+lungn830.jpeg,757,Benign tissue,Benign tissue,0.9959,0.0023,0.9959,0.0018
+lungn955.jpeg,757,Benign tissue,Benign tissue,0.9988,0.0008,0.9988,0.0004
+lungn1193.jpeg,759,Benign tissue,Benign tissue,0.9963,0.0018,0.9963,0.002
+lungn1495.jpeg,759,Benign tissue,Benign tissue,0.9969,0.0011,0.9969,0.002
+lungn1556.jpeg,759,Benign tissue,Benign tissue,0.9962,0.0017,0.9962,0.0021
+lungn1557.jpeg,759,Benign tissue,Benign tissue,0.9965,0.0013,0.9965,0.0022
+lungn2040.jpeg,759,Benign tissue,Benign tissue,0.9984,0.0008,0.9984,0.0008
+lungn2041.jpeg,759,Benign tissue,Benign tissue,0.9972,0.0006,0.9972,0.0022
+lungn2168.jpeg,759,Benign tissue,Benign tissue,0.9973,0.0013,0.9973,0.0014
+lungn2404.jpeg,759,Benign tissue,Benign tissue,0.9951,0.0024,0.9951,0.0025
+lungn2405.jpeg,759,Benign tissue,Benign tissue,0.9976,0.0008,0.9976,0.0016
+lungn2468.jpeg,759,Benign tissue,Benign tissue,0.9966,0.0009,0.9966,0.0025
+lungn3249.jpeg,759,Benign tissue,Benign tissue,0.9973,0.0013,0.9973,0.0014
+lungn3313.jpeg,759,Benign tissue,Benign tissue,0.9973,0.0013,0.9973,0.0013
+lungn3851.jpeg,759,Benign tissue,Benign tissue,0.9973,0.001,0.9973,0.0016
+lungn3912.jpeg,759,Benign tissue,Benign tissue,0.9974,0.0016,0.9974,0.001
+lungn4084.jpeg,759,Benign tissue,Benign tissue,0.9959,0.0015,0.9959,0.0026
+lungn4260.jpeg,759,Benign tissue,Benign tissue,0.997,0.0012,0.997,0.0018
+lungn4380.jpeg,759,Benign tissue,Benign tissue,0.9965,0.0014,0.9965,0.0021
+lungn4864.jpeg,759,Benign tissue,Benign tissue,0.9958,0.0013,0.9958,0.003
+lungn4865.jpeg,759,Benign tissue,Benign tissue,0.997,0.0011,0.997,0.002
+lungn54.jpeg,759,Benign tissue,Benign tissue,0.997,0.0015,0.997,0.0015
+lungn589.jpeg,759,Benign tissue,Benign tissue,0.9958,0.0013,0.9958,0.003
+lungn706.jpeg,759,Benign tissue,Benign tissue,0.9945,0.0017,0.9945,0.0037
+lungn950.jpeg,759,Benign tissue,Benign tissue,0.9971,0.0011,0.9971,0.0018
+lungn1067.jpeg,785,Benign tissue,Benign tissue,0.9959,0.0021,0.9959,0.002
+lungn1068.jpeg,785,Benign tissue,Benign tissue,0.9949,0.0024,0.9949,0.0027
+lungn1243.jpeg,785,Benign tissue,Benign tissue,0.9959,0.0017,0.9959,0.0024
+lungn1367.jpeg,785,Benign tissue,Benign tissue,0.992,0.0045,0.992,0.0036
+lungn1850.jpeg,785,Benign tissue,Benign tissue,0.9978,0.0011,0.9978,0.001
+lungn1851.jpeg,785,Benign tissue,Benign tissue,0.9973,0.001,0.9973,0.0016
+lungn1909.jpeg,785,Benign tissue,Benign tissue,0.9959,0.0017,0.9959,0.0024
+lungn2216.jpeg,785,Benign tissue,Benign tissue,0.9981,0.001,0.9981,0.0009
+lungn2520.jpeg,785,Benign tissue,Benign tissue,0.9957,0.0023,0.9957,0.002
+lungn2943.jpeg,785,Benign tissue,Benign tissue,0.9975,0.001,0.9975,0.0015
+lungn2944.jpeg,785,Benign tissue,Benign tissue,0.998,0.0012,0.998,0.0008
+lungn3657.jpeg,785,Benign tissue,Benign tissue,0.9958,0.002,0.9958,0.0022
+lungn3658.jpeg,785,Benign tissue,Benign tissue,0.9966,0.0014,0.9966,0.002
+lungn4133.jpeg,785,Benign tissue,Benign tissue,0.9961,0.0022,0.9961,0.0017
+lungn4491.jpeg,785,Benign tissue,Benign tissue,0.9955,0.0022,0.9955,0.0023
+lungn4617.jpeg,785,Benign tissue,Benign tissue,0.9961,0.0021,0.9961,0.0018
+lungn518.jpeg,785,Benign tissue,Benign tissue,0.9962,0.002,0.9962,0.0018
+lungn519.jpeg,785,Benign tissue,Benign tissue,0.9974,0.0014,0.9974,0.0012
+lungn874.jpeg,785,Benign tissue,Benign tissue,0.9979,0.0009,0.9979,0.0012
+lungn940.jpeg,785,Benign tissue,Benign tissue,0.9967,0.0017,0.9967,0.0016
+lungn1117.jpeg,787,Benign tissue,Benign tissue,0.9958,0.002,0.9958,0.0022
+lungn1232.jpeg,787,Benign tissue,Benign tissue,0.9948,0.0021,0.9948,0.0031
+lungn1233.jpeg,787,Benign tissue,Benign tissue,0.9945,0.0023,0.9945,0.0033
+lungn1351.jpeg,787,Benign tissue,Benign tissue,0.9948,0.002,0.9948,0.0032
+lungn1661.jpeg,787,Benign tissue,Benign tissue,0.9876,0.0054,0.9876,0.007
+lungn1662.jpeg,787,Benign tissue,Benign tissue,0.9937,0.0032,0.9937,0.0031
+lungn207.jpeg,787,Benign tissue,Benign tissue,0.9929,0.0031,0.9929,0.004
+lungn2270.jpeg,787,Benign tissue,Benign tissue,0.9932,0.0024,0.9932,0.0044
+lungn2447.jpeg,787,Benign tissue,Benign tissue,0.9979,0.0009,0.9979,0.0012
+lungn2878.jpeg,787,Benign tissue,Benign tissue,0.9959,0.0016,0.9959,0.0026
+lungn3599.jpeg,787,Benign tissue,Benign tissue,0.9966,0.0013,0.9966,0.0021
+lungn3651.jpeg,787,Benign tissue,Benign tissue,0.9946,0.002,0.9946,0.0034
+lungn3652.jpeg,787,Benign tissue,Benign tissue,0.9948,0.0021,0.9948,0.0031
+lungn3713.jpeg,787,Benign tissue,Benign tissue,0.9953,0.0022,0.9953,0.0026
+lungn390.jpeg,787,Benign tissue,Benign tissue,0.9956,0.0017,0.9956,0.0027
+lungn4008.jpeg,787,Benign tissue,Benign tissue,0.996,0.0016,0.996,0.0023
+lungn4364.jpeg,787,Benign tissue,Benign tissue,0.9963,0.0015,0.9963,0.0022
+lungn4545.jpeg,787,Benign tissue,Benign tissue,0.9926,0.0031,0.9926,0.0043
+lungn4966.jpeg,787,Benign tissue,Benign tissue,0.9958,0.0018,0.9958,0.0024
+lungn686.jpeg,787,Benign tissue,Benign tissue,0.9948,0.0021,0.9948,0.0031
+lungn865.jpeg,787,Benign tissue,Benign tissue,0.9966,0.0013,0.9966,0.0021
+lungn933.jpeg,787,Benign tissue,Benign tissue,0.994,0.0025,0.994,0.0034
+lungn121.jpeg,790,Benign tissue,Benign tissue,0.997,0.0018,0.997,0.0012
+lungn1327.jpeg,790,Benign tissue,Benign tissue,0.9976,0.0011,0.9976,0.0013
+lungn1580.jpeg,790,Benign tissue,Benign tissue,0.9943,0.0027,0.9943,0.003
+lungn2363.jpeg,790,Benign tissue,Benign tissue,0.9928,0.0036,0.9928,0.0036
+lungn2607.jpeg,790,Benign tissue,Benign tissue,0.9979,0.001,0.9979,0.001
+lungn2608.jpeg,790,Benign tissue,Benign tissue,0.9971,0.0013,0.9971,0.0016
+lungn2792.jpeg,790,Benign tissue,Benign tissue,0.9962,0.0014,0.9962,0.0024
+lungn2793.jpeg,790,Benign tissue,Benign tissue,0.9964,0.0018,0.9964,0.0017
+lungn2855.jpeg,790,Benign tissue,Benign tissue,0.9978,0.0013,0.9978,0.0009
+lungn2856.jpeg,790,Benign tissue,Benign tissue,0.9966,0.0015,0.9966,0.0019
+lungn2968.jpeg,790,Benign tissue,Benign tissue,0.9981,0.0009,0.9981,0.0009
+lungn3447.jpeg,790,Benign tissue,Benign tissue,0.9974,0.0011,0.9974,0.0015
+lungn364.jpeg,790,Benign tissue,Benign tissue,0.9971,0.0014,0.9971,0.0015
+lungn3684.jpeg,790,Benign tissue,Benign tissue,0.9941,0.0028,0.9941,0.0031
+lungn4166.jpeg,790,Benign tissue,Benign tissue,0.997,0.0017,0.997,0.0013
+lungn4228.jpeg,790,Benign tissue,Benign tissue,0.9956,0.0028,0.9956,0.0016
+lungn4464.jpeg,790,Benign tissue,Benign tissue,0.9979,0.001,0.9979,0.001
+lungn544.jpeg,790,Benign tissue,Benign tissue,0.9976,0.0011,0.9976,0.0013
+lungn723.jpeg,790,Benign tissue,Benign tissue,0.9962,0.0022,0.9962,0.0016
+lungn1066.jpeg,796,Benign tissue,Benign tissue,0.9964,0.0019,0.9964,0.0018
+lungn1483.jpeg,796,Benign tissue,Benign tissue,0.9944,0.0026,0.9944,0.0029
+lungn209.jpeg,796,Benign tissue,Benign tissue,0.9956,0.0019,0.9956,0.0025
+lungn2762.jpeg,796,Benign tissue,Benign tissue,0.9958,0.0025,0.9958,0.0017
+lungn2763.jpeg,796,Benign tissue,Benign tissue,0.9962,0.0021,0.9962,0.0017
+lungn2941.jpeg,796,Benign tissue,Benign tissue,0.9975,0.0012,0.9975,0.0014
+lungn3238.jpeg,796,Benign tissue,Benign tissue,0.9954,0.002,0.9954,0.0025
+lungn3481.jpeg,796,Benign tissue,Benign tissue,0.9981,0.0012,0.9981,0.0007
+lungn3482.jpeg,796,Benign tissue,Benign tissue,0.9961,0.0021,0.9961,0.0018
+lungn3483.jpeg,796,Benign tissue,Benign tissue,0.9949,0.0027,0.9949,0.0023
+lungn3543.jpeg,796,Benign tissue,Benign tissue,0.9976,0.0013,0.9976,0.0012
+lungn3839.jpeg,796,Benign tissue,Benign tissue,0.9974,0.0014,0.9974,0.0012
+lungn4372.jpeg,796,Benign tissue,Benign tissue,0.9951,0.0023,0.9951,0.0026
+lungn4613.jpeg,796,Benign tissue,Benign tissue,0.9971,0.0016,0.9971,0.0013
+lungn4667.jpeg,796,Benign tissue,Benign tissue,0.9968,0.0019,0.9968,0.0013
+lungn517.jpeg,796,Benign tissue,Benign tissue,0.9944,0.0029,0.9944,0.0028
+lungn638.jpeg,796,Benign tissue,Benign tissue,0.9971,0.0015,0.9971,0.0014
+lungn814.jpeg,796,Benign tissue,Benign tissue,0.9967,0.002,0.9967,0.0013
+lungn1316.jpeg,808,Benign tissue,Benign tissue,0.9972,0.0015,0.9972,0.0013
+lungn1317.jpeg,808,Benign tissue,Benign tissue,0.9977,0.0013,0.9977,0.001
+lungn1567.jpeg,808,Benign tissue,Benign tissue,0.9961,0.0016,0.9961,0.0023
+lungn1568.jpeg,808,Benign tissue,Benign tissue,0.9973,0.0009,0.9973,0.0018
+lungn1687.jpeg,808,Benign tissue,Benign tissue,0.9905,0.0061,0.9905,0.0034
+lungn1688.jpeg,808,Benign tissue,Benign tissue,0.993,0.0039,0.993,0.003
+lungn1753.jpeg,808,Benign tissue,Benign tissue,0.9969,0.0013,0.9969,0.0018
+lungn1754.jpeg,808,Benign tissue,Benign tissue,0.9916,0.0059,0.9916,0.0025
+lungn1929.jpeg,808,Benign tissue,Benign tissue,0.9931,0.0033,0.9931,0.0036
+lungn2057.jpeg,808,Benign tissue,Benign tissue,0.9963,0.0019,0.9963,0.0018
+lungn2116.jpeg,808,Benign tissue,Benign tissue,0.9976,0.0014,0.9976,0.001
+lungn2117.jpeg,808,Benign tissue,Benign tissue,0.9978,0.0011,0.9978,0.0011
+lungn2350.jpeg,808,Benign tissue,Benign tissue,0.9969,0.0015,0.9969,0.0015
+lungn3021.jpeg,808,Benign tissue,Benign tissue,0.9908,0.0064,0.9908,0.0028
+lungn3373.jpeg,808,Benign tissue,Benign tissue,0.9978,0.0011,0.9978,0.0011
+lungn3504.jpeg,808,Benign tissue,Benign tissue,0.9966,0.0018,0.9966,0.0017
+lungn3740.jpeg,808,Benign tissue,Benign tissue,0.9986,0.0006,0.9986,0.0008
+lungn3921.jpeg,808,Benign tissue,Benign tissue,0.9949,0.0027,0.9949,0.0024
+lungn3979.jpeg,808,Benign tissue,Benign tissue,0.9976,0.0012,0.9976,0.0012
+lungn4271.jpeg,808,Benign tissue,Benign tissue,0.9958,0.0017,0.9958,0.0025
+lungn4332.jpeg,808,Benign tissue,Benign tissue,0.9969,0.0013,0.9969,0.0018
+lungn4634.jpeg,808,Benign tissue,Benign tissue,0.9958,0.0022,0.9958,0.002
+lungn4686.jpeg,808,Benign tissue,Benign tissue,0.9966,0.0018,0.9966,0.0016
+lungn4687.jpeg,808,Benign tissue,Benign tissue,0.9972,0.0015,0.9972,0.0013
+lungn601.jpeg,808,Benign tissue,Benign tissue,0.9957,0.0023,0.9957,0.002
+lungn1035.jpeg,830,Benign tissue,Benign tissue,0.9931,0.0034,0.9931,0.0035
+lungn1519.jpeg,830,Benign tissue,Benign tissue,0.9924,0.0015,0.9924,0.0061
+lungn1941.jpeg,830,Benign tissue,Benign tissue,0.9953,0.0017,0.9953,0.003
+lungn1942.jpeg,830,Benign tissue,Benign tissue,0.9926,0.0031,0.9926,0.0043
+lungn2069.jpeg,830,Benign tissue,Benign tissue,0.9963,0.0022,0.9963,0.0015
+lungn2494.jpeg,830,Benign tissue,Benign tissue,0.9949,0.0013,0.9949,0.0038
+lungn2495.jpeg,830,Benign tissue,Benign tissue,0.9949,0.0027,0.9949,0.0024
+lungn2614.jpeg,830,Benign tissue,Benign tissue,0.9954,0.0009,0.9954,0.0037
+lungn2671.jpeg,830,Benign tissue,Benign tissue,0.9933,0.0019,0.9933,0.0049
+lungn2911.jpeg,830,Benign tissue,Benign tissue,0.9966,0.0008,0.9966,0.0026
+lungn2912.jpeg,830,Benign tissue,Benign tissue,0.9954,0.0023,0.9954,0.0023
+lungn3091.jpeg,830,Benign tissue,Benign tissue,0.9922,0.0014,0.9922,0.0064
+lungn3210.jpeg,830,Benign tissue,Benign tissue,0.9956,0.0028,0.9956,0.0016
+lungn3632.jpeg,830,Benign tissue,Benign tissue,0.9958,0.001,0.9958,0.0032
+lungn3753.jpeg,830,Benign tissue,Benign tissue,0.9898,0.0013,0.9898,0.0089
+lungn3816.jpeg,830,Benign tissue,Benign tissue,0.9949,0.0027,0.9949,0.0024
+lungn3817.jpeg,830,Benign tissue,Benign tissue,0.9957,0.0021,0.9957,0.0022
+lungn4702.jpeg,830,Benign tissue,Benign tissue,0.9951,0.0027,0.9951,0.0021
+lungn725.jpeg,830,Benign tissue,Benign tissue,0.9933,0.0019,0.9933,0.0049
+lungn779.jpeg,830,Benign tissue,Benign tissue,0.9942,0.0023,0.9942,0.0035
+lungn1018.jpeg,838,Benign tissue,Benign tissue,0.9951,0.0026,0.9951,0.0022
+lungn1019.jpeg,838,Benign tissue,Benign tissue,0.9962,0.0021,0.9962,0.0018
+lungn1132.jpeg,838,Benign tissue,Benign tissue,0.9932,0.0026,0.9932,0.0042
+lungn1254.jpeg,838,Benign tissue,Benign tissue,0.9939,0.003,0.9939,0.003
+lungn1382.jpeg,838,Benign tissue,Benign tissue,0.9948,0.0026,0.9948,0.0026
+lungn1439.jpeg,838,Benign tissue,Benign tissue,0.9951,0.0026,0.9951,0.0023
+lungn1921.jpeg,838,Benign tissue,Benign tissue,0.9949,0.0027,0.9949,0.0024
+lungn1989.jpeg,838,Benign tissue,Benign tissue,0.9977,0.0011,0.9977,0.0012
+lungn2473.jpeg,838,Benign tissue,Benign tissue,0.9959,0.0022,0.9959,0.0019
+lungn2653.jpeg,838,Benign tissue,Benign tissue,0.9947,0.0028,0.9947,0.0026
+lungn3015.jpeg,838,Benign tissue,Benign tissue,0.9967,0.0021,0.9967,0.0012
+lungn3016.jpeg,838,Benign tissue,Benign tissue,0.9977,0.0011,0.9977,0.0012
+lungn3136.jpeg,838,Benign tissue,Benign tissue,0.9971,0.0015,0.9971,0.0015
+lungn3370.jpeg,838,Benign tissue,Benign tissue,0.9967,0.0021,0.9967,0.0012
+lungn3560.jpeg,838,Benign tissue,Benign tissue,0.9954,0.0024,0.9954,0.0021
+lungn4029.jpeg,838,Benign tissue,Benign tissue,0.9925,0.0042,0.9925,0.0033
+lungn4090.jpeg,838,Benign tissue,Benign tissue,0.9956,0.0021,0.9956,0.0023
+lungn4385.jpeg,838,Benign tissue,Benign tissue,0.9953,0.0024,0.9953,0.0022
+lungn4740.jpeg,838,Benign tissue,Benign tissue,0.9927,0.0052,0.9927,0.0021
+lungn709.jpeg,838,Benign tissue,Benign tissue,0.9956,0.0025,0.9956,0.0019
+lungn825.jpeg,838,Benign tissue,Benign tissue,0.9973,0.0015,0.9973,0.0013
+lungn1141.jpeg,847,Benign tissue,Benign tissue,0.9952,0.0022,0.9952,0.0026
+lungn1575.jpeg,847,Benign tissue,Benign tissue,0.9961,0.002,0.9961,0.0019
+lungn1576.jpeg,847,Benign tissue,Benign tissue,0.9959,0.0019,0.9959,0.0022
+lungn18.jpeg,847,Benign tissue,Benign tissue,0.9971,0.001,0.9971,0.0019
+lungn2424.jpeg,847,Benign tissue,Benign tissue,0.9955,0.0022,0.9955,0.0023
+lungn2547.jpeg,847,Benign tissue,Benign tissue,0.9961,0.0017,0.9961,0.0021
+lungn2726.jpeg,847,Benign tissue,Benign tissue,0.9959,0.002,0.9959,0.0021
+lungn2785.jpeg,847,Benign tissue,Benign tissue,0.9951,0.0018,0.9951,0.0031
+lungn3024.jpeg,847,Benign tissue,Benign tissue,0.996,0.002,0.996,0.002
+lungn3025.jpeg,847,Benign tissue,Benign tissue,0.9959,0.0019,0.9959,0.0022
+lungn3260.jpeg,847,Benign tissue,Benign tissue,0.9956,0.0015,0.9956,0.0029
+lungn3321.jpeg,847,Benign tissue,Benign tissue,0.9967,0.0016,0.9967,0.0017
+lungn3322.jpeg,847,Benign tissue,Benign tissue,0.9947,0.0023,0.9947,0.003
+lungn3379.jpeg,847,Benign tissue,Benign tissue,0.9965,0.0017,0.9965,0.0018
+lungn3567.jpeg,847,Benign tissue,Benign tissue,0.997,0.0015,0.997,0.0014
+lungn362.jpeg,847,Benign tissue,Benign tissue,0.997,0.0015,0.997,0.0014
+lungn3803.jpeg,847,Benign tissue,Benign tissue,0.9967,0.0013,0.9967,0.002
+lungn3863.jpeg,847,Benign tissue,Benign tissue,0.9961,0.0015,0.9961,0.0024
+lungn3924.jpeg,847,Benign tissue,Benign tissue,0.997,0.0014,0.997,0.0015
+lungn4041.jpeg,847,Benign tissue,Benign tissue,0.9952,0.0021,0.9952,0.0026
+lungn4161.jpeg,847,Benign tissue,Benign tissue,0.996,0.0018,0.996,0.0022
+lungn4399.jpeg,847,Benign tissue,Benign tissue,0.9966,0.0014,0.9966,0.002
+lungn4640.jpeg,847,Benign tissue,Benign tissue,0.9963,0.0018,0.9963,0.0019
+lungn4757.jpeg,847,Benign tissue,Benign tissue,0.9964,0.0012,0.9964,0.0024
+lungn608.jpeg,847,Benign tissue,Benign tissue,0.995,0.0021,0.995,0.0029
+lungn64.jpeg,847,Benign tissue,Benign tissue,0.9959,0.0019,0.9959,0.0022
+lungn717.jpeg,847,Benign tissue,Benign tissue,0.9937,0.003,0.9937,0.0033
+lungn1101.jpeg,852,Benign tissue,Benign tissue,0.9976,0.001,0.9976,0.0014
+lungn1102.jpeg,852,Benign tissue,Benign tissue,0.9956,0.0017,0.9956,0.0027
+lungn2194.jpeg,852,Benign tissue,Benign tissue,0.9966,0.0011,0.9966,0.0023
+lungn2195.jpeg,852,Benign tissue,Benign tissue,0.9979,0.0008,0.9979,0.0013
+lungn2254.jpeg,852,Benign tissue,Benign tissue,0.9968,0.0012,0.9968,0.002
+lungn2677.jpeg,852,Benign tissue,Benign tissue,0.9964,0.0011,0.9964,0.0025
+lungn2739.jpeg,852,Benign tissue,Benign tissue,0.9981,0.0008,0.9981,0.0011
+lungn2972.jpeg,852,Benign tissue,Benign tissue,0.9968,0.0011,0.9968,0.002
+lungn2973.jpeg,852,Benign tissue,Benign tissue,0.9968,0.0014,0.9968,0.0018
+lungn3277.jpeg,852,Benign tissue,Benign tissue,0.9978,0.0008,0.9978,0.0014
+lungn3387.jpeg,852,Benign tissue,Benign tissue,0.9979,0.001,0.9979,0.0011
+lungn3578.jpeg,852,Benign tissue,Benign tissue,0.9973,0.0009,0.9973,0.0017
+lungn375.jpeg,852,Benign tissue,Benign tissue,0.9975,0.0008,0.9975,0.0017
+lungn4109.jpeg,852,Benign tissue,Benign tissue,0.9966,0.001,0.9966,0.0024
+lungn4177.jpeg,852,Benign tissue,Benign tissue,0.9955,0.0012,0.9955,0.0033
+lungn4287.jpeg,852,Benign tissue,Benign tissue,0.997,0.0012,0.997,0.0019
+lungn4288.jpeg,852,Benign tissue,Benign tissue,0.9971,0.0011,0.9971,0.0019
+lungn4345.jpeg,852,Benign tissue,Benign tissue,0.9957,0.0013,0.9957,0.003
+lungn4409.jpeg,852,Benign tissue,Benign tissue,0.9939,0.0019,0.9939,0.0042
+lungn4410.jpeg,852,Benign tissue,Benign tissue,0.9968,0.0011,0.9968,0.002
+lungn4650.jpeg,852,Benign tissue,Benign tissue,0.9968,0.0017,0.9968,0.0015
+lungn4891.jpeg,852,Benign tissue,Benign tissue,0.9963,0.0016,0.9963,0.0021
+lungn783.jpeg,852,Benign tissue,Benign tissue,0.9972,0.001,0.9972,0.0018
+lungn853.jpeg,852,Benign tissue,Benign tissue,0.9976,0.0008,0.9976,0.0016
+lungn909.jpeg,852,Benign tissue,Benign tissue,0.9949,0.002,0.9949,0.0031
+lungn910.jpeg,852,Benign tissue,Benign tissue,0.9965,0.0013,0.9965,0.0022
+lungn1263.jpeg,860,Benign tissue,Benign tissue,0.9938,0.0011,0.9938,0.0052
+lungn1450.jpeg,860,Benign tissue,Benign tissue,0.996,0.0011,0.996,0.0029
+lungn1691.jpeg,860,Benign tissue,Benign tissue,0.9977,0.0007,0.9977,0.0016
+lungn17.jpeg,860,Benign tissue,Benign tissue,0.9934,0.0028,0.9934,0.0038
+lungn2061.jpeg,860,Benign tissue,Benign tissue,0.9948,0.0012,0.9948,0.0041
+lungn2542.jpeg,860,Benign tissue,Benign tissue,0.9953,0.0012,0.9953,0.0036
+lungn2543.jpeg,860,Benign tissue,Benign tissue,0.994,0.0018,0.994,0.0042
+lungn2544.jpeg,860,Benign tissue,Benign tissue,0.9949,0.0014,0.9949,0.0037
+lungn3862.jpeg,860,Benign tissue,Benign tissue,0.9952,0.0015,0.9952,0.0033
+lungn4220.jpeg,860,Benign tissue,Benign tissue,0.993,0.0026,0.993,0.0045
+lungn4396.jpeg,860,Benign tissue,Benign tissue,0.9978,0.0007,0.9978,0.0015
+lungn4397.jpeg,860,Benign tissue,Benign tissue,0.9882,0.0033,0.9882,0.0085
+lungn4462.jpeg,860,Benign tissue,Benign tissue,0.9946,0.0017,0.9946,0.0038
+lungn4574.jpeg,860,Benign tissue,Benign tissue,0.9967,0.0012,0.9967,0.0021
+lungn4875.jpeg,860,Benign tissue,Benign tissue,0.9934,0.0023,0.9934,0.0043
+lungn4876.jpeg,860,Benign tissue,Benign tissue,0.9884,0.0033,0.9884,0.0083
+lungn716.jpeg,860,Benign tissue,Benign tissue,0.992,0.0033,0.992,0.0048
+lungn773.jpeg,860,Benign tissue,Benign tissue,0.9939,0.0022,0.9939,0.0039
+lungn1234.jpeg,861,Benign tissue,Benign tissue,0.9975,0.0009,0.9975,0.0016
+lungn1421.jpeg,861,Benign tissue,Benign tissue,0.9988,0.0006,0.9988,0.0006
+lungn147.jpeg,861,Benign tissue,Benign tissue,0.9985,0.0008,0.9985,0.0007
+lungn1902.jpeg,861,Benign tissue,Benign tissue,0.994,0.0025,0.994,0.0035
+lungn2097.jpeg,861,Benign tissue,Benign tissue,0.9986,0.0007,0.9986,0.0007
+lungn2449.jpeg,861,Benign tissue,Benign tissue,0.994,0.0032,0.994,0.0028
+lungn2450.jpeg,861,Benign tissue,Benign tissue,0.9966,0.0018,0.9966,0.0015
+lungn263.jpeg,861,Benign tissue,Benign tissue,0.996,0.0022,0.996,0.0018
+lungn2634.jpeg,861,Benign tissue,Benign tissue,0.9978,0.0014,0.9978,0.0007
+lungn2879.jpeg,861,Benign tissue,Benign tissue,0.9984,0.0008,0.9984,0.0009
+lungn2934.jpeg,861,Benign tissue,Benign tissue,0.9981,0.0011,0.9981,0.0008
+lungn3172.jpeg,861,Benign tissue,Benign tissue,0.9955,0.0014,0.9955,0.003
+lungn3233.jpeg,861,Benign tissue,Benign tissue,0.9915,0.0042,0.9915,0.0043
+lungn331.jpeg,861,Benign tissue,Benign tissue,0.9976,0.0011,0.9976,0.0013
+lungn3417.jpeg,861,Benign tissue,Benign tissue,0.9882,0.0048,0.9882,0.007
+lungn3536.jpeg,861,Benign tissue,Benign tissue,0.9975,0.0014,0.9975,0.0012
+lungn3600.jpeg,861,Benign tissue,Benign tissue,0.9981,0.0011,0.9981,0.0008
+lungn391.jpeg,861,Benign tissue,Benign tissue,0.9978,0.0013,0.9978,0.0009
+lungn392.jpeg,861,Benign tissue,Benign tissue,0.9966,0.0016,0.9966,0.0018
+lungn447.jpeg,861,Benign tissue,Benign tissue,0.9986,0.0007,0.9986,0.0007
+lungn4486.jpeg,861,Benign tissue,Benign tissue,0.9971,0.0015,0.9971,0.0014
+lungn4785.jpeg,861,Benign tissue,Benign tissue,0.9977,0.0013,0.9977,0.001
+lungn4909.jpeg,861,Benign tissue,Benign tissue,0.9977,0.0008,0.9977,0.0014
+lungn4969.jpeg,861,Benign tissue,Benign tissue,0.998,0.0008,0.998,0.0012
+lungn510.jpeg,861,Benign tissue,Benign tissue,0.9973,0.0014,0.9973,0.0013
+lungn806.jpeg,861,Benign tissue,Benign tissue,0.9973,0.0007,0.9973,0.002
+lungn992.jpeg,861,Benign tissue,Benign tissue,0.9978,0.0013,0.9978,0.0009
+lungn993.jpeg,861,Benign tissue,Benign tissue,0.9964,0.0021,0.9964,0.0015
+lungn1467.jpeg,876,Benign tissue,Benign tissue,0.9977,0.0014,0.9977,0.001
+lungn1529.jpeg,876,Benign tissue,Benign tissue,0.9964,0.0018,0.9964,0.0017
+lungn1710.jpeg,876,Benign tissue,Benign tissue,0.9967,0.0014,0.9967,0.0019
+lungn1776.jpeg,876,Benign tissue,Benign tissue,0.9959,0.0018,0.9959,0.0023
+lungn1951.jpeg,876,Benign tissue,Benign tissue,0.9983,0.0007,0.9983,0.001
+lungn2083.jpeg,876,Benign tissue,Benign tissue,0.9969,0.0017,0.9969,0.0014
+lungn2442.jpeg,876,Benign tissue,Benign tissue,0.9972,0.0015,0.9972,0.0013
+lungn2500.jpeg,876,Benign tissue,Benign tissue,0.998,0.0011,0.998,0.0009
+lungn2624.jpeg,876,Benign tissue,Benign tissue,0.9967,0.0014,0.9967,0.0019
+lungn3036.jpeg,876,Benign tissue,Benign tissue,0.9977,0.001,0.9977,0.0013
+lungn318.jpeg,876,Benign tissue,Benign tissue,0.9967,0.0016,0.9967,0.0018
+lungn3582.jpeg,876,Benign tissue,Benign tissue,0.996,0.0028,0.996,0.0012
+lungn3887.jpeg,876,Benign tissue,Benign tissue,0.9974,0.0011,0.9974,0.0015
+lungn4293.jpeg,876,Benign tissue,Benign tissue,0.9968,0.0013,0.9968,0.0019
+lungn4419.jpeg,876,Benign tissue,Benign tissue,0.9961,0.0018,0.9961,0.0021
+lungn4477.jpeg,876,Benign tissue,Benign tissue,0.9983,0.0008,0.9983,0.0009
+lungn682.jpeg,876,Benign tissue,Benign tissue,0.998,0.0011,0.998,0.0009
+lungn857.jpeg,876,Benign tissue,Benign tissue,0.9959,0.002,0.9959,0.002
+lungn1116.jpeg,877,Benign tissue,Benign tissue,0.9965,0.0024,0.9965,0.0011
+lungn1169.jpeg,877,Benign tissue,Benign tissue,0.9971,0.0017,0.9971,0.0012
+lungn1839.jpeg,877,Benign tissue,Benign tissue,0.994,0.0037,0.994,0.0023
+lungn1840.jpeg,877,Benign tissue,Benign tissue,0.997,0.0017,0.997,0.0013
+lungn2267.jpeg,877,Benign tissue,Benign tissue,0.9971,0.0015,0.9971,0.0014
+lungn2329.jpeg,877,Benign tissue,Benign tissue,0.9983,0.0011,0.9983,0.0006
+lungn2386.jpeg,877,Benign tissue,Benign tissue,0.9938,0.0031,0.9938,0.0031
+lungn2512.jpeg,877,Benign tissue,Benign tissue,0.9945,0.0037,0.9945,0.0018
+lungn2754.jpeg,877,Benign tissue,Benign tissue,0.9968,0.002,0.9968,0.0012
+lungn2816.jpeg,877,Benign tissue,Benign tissue,0.9958,0.0025,0.9958,0.0017
+lungn3048.jpeg,877,Benign tissue,Benign tissue,0.9945,0.0037,0.9945,0.0018
+lungn3112.jpeg,877,Benign tissue,Benign tissue,0.9894,0.0057,0.9894,0.0049
+lungn3113.jpeg,877,Benign tissue,Benign tissue,0.9982,0.001,0.9982,0.0009
+lungn3231.jpeg,877,Benign tissue,Benign tissue,0.9979,0.0012,0.9979,0.0009
+lungn3411.jpeg,877,Benign tissue,Benign tissue,0.9979,0.0012,0.9979,0.0008
+lungn4362.jpeg,877,Benign tissue,Benign tissue,0.998,0.0009,0.998,0.001
+lungn4543.jpeg,877,Benign tissue,Benign tissue,0.9951,0.003,0.9951,0.0019
+lungn4907.jpeg,877,Benign tissue,Benign tissue,0.9948,0.0034,0.9948,0.0018
+lungn801.jpeg,877,Benign tissue,Benign tissue,0.994,0.0037,0.994,0.0023
+lungn1157.jpeg,879,Benign tissue,Benign tissue,0.995,0.0029,0.995,0.0021
+lungn1158.jpeg,879,Benign tissue,Benign tissue,0.9964,0.0018,0.9964,0.0018
+lungn1711.jpeg,879,Benign tissue,Benign tissue,0.9953,0.001,0.9953,0.0037
+lungn1953.jpeg,879,Benign tissue,Benign tissue,0.9935,0.0023,0.9935,0.0042
+lungn2085.jpeg,879,Benign tissue,Benign tissue,0.9947,0.0025,0.9947,0.0028
+lungn2140.jpeg,879,Benign tissue,Benign tissue,0.996,0.0019,0.996,0.0021
+lungn2141.jpeg,879,Benign tissue,Benign tissue,0.9959,0.0007,0.9959,0.0034
+lungn2625.jpeg,879,Benign tissue,Benign tissue,0.9962,0.002,0.9962,0.0018
+lungn2868.jpeg,879,Benign tissue,Benign tissue,0.9978,0.0012,0.9978,0.0011
+lungn3038.jpeg,879,Benign tissue,Benign tissue,0.993,0.0038,0.993,0.0032
+lungn3283.jpeg,879,Benign tissue,Benign tissue,0.9961,0.0019,0.9961,0.0021
+lungn3284.jpeg,879,Benign tissue,Benign tissue,0.9961,0.0016,0.9961,0.0023
+lungn3585.jpeg,879,Benign tissue,Benign tissue,0.9967,0.0011,0.9967,0.0022
+lungn3586.jpeg,879,Benign tissue,Benign tissue,0.9955,0.0016,0.9955,0.003
+lungn3587.jpeg,879,Benign tissue,Benign tissue,0.9959,0.0007,0.9959,0.0034
+lungn379.jpeg,879,Benign tissue,Benign tissue,0.9973,0.0012,0.9973,0.0015
+lungn3944.jpeg,879,Benign tissue,Benign tissue,0.9962,0.0018,0.9962,0.0019
+lungn4058.jpeg,879,Benign tissue,Benign tissue,0.9962,0.0017,0.9962,0.0021
+lungn4296.jpeg,879,Benign tissue,Benign tissue,0.9964,0.0014,0.9964,0.0021
+lungn4599.jpeg,879,Benign tissue,Benign tissue,0.9962,0.0018,0.9962,0.002
+lungn4997.jpeg,879,Benign tissue,Benign tissue,0.9953,0.001,0.9953,0.0037
+lungn563.jpeg,879,Benign tissue,Benign tissue,0.9965,0.0017,0.9965,0.0019
+lungn789.jpeg,879,Benign tissue,Benign tissue,0.9974,0.0014,0.9974,0.0012
+lungn982.jpeg,879,Benign tissue,Benign tissue,0.9955,0.0012,0.9955,0.0033
+lungn1044.jpeg,888,Benign tissue,Benign tissue,0.9931,0.0056,0.9931,0.0013
+lungn1161.jpeg,888,Benign tissue,Benign tissue,0.9893,0.0089,0.9893,0.0019
+lungn1342.jpeg,888,Benign tissue,Benign tissue,0.9867,0.013,0.9867,0.0003
+lungn1343.jpeg,888,Benign tissue,Benign tissue,0.9937,0.0027,0.9937,0.0036
+lungn1650.jpeg,888,Benign tissue,Benign tissue,0.9428,0.0566,0.9428,0.0006
+lungn1955.jpeg,888,Benign tissue,Benign tissue,0.902,0.0971,0.902,0.0009
+lungn1956.jpeg,888,Benign tissue,Benign tissue,0.9954,0.0034,0.9954,0.0012
+lungn2144.jpeg,888,Benign tissue,Adenocarcinoma,0.8786,0.8786,0.1205,0.0009
+lungn2257.jpeg,888,Benign tissue,Benign tissue,0.9544,0.045,0.9544,0.0007
+lungn323.jpeg,888,Benign tissue,Benign tissue,0.9978,0.0012,0.9978,0.001
+lungn3524.jpeg,888,Benign tissue,Benign tissue,0.8876,0.1117,0.8876,0.0007
+lungn3592.jpeg,888,Benign tissue,Benign tissue,0.9818,0.014,0.9818,0.0042
+lungn3946.jpeg,888,Benign tissue,Benign tissue,0.5223,0.477,0.5223,0.0008
+lungn4481.jpeg,888,Benign tissue,Benign tissue,0.8712,0.1277,0.8712,0.0012
+lungn4482.jpeg,888,Benign tissue,Benign tissue,0.9227,0.0766,0.9227,0.0007
+lungn4534.jpeg,888,Benign tissue,Benign tissue,0.9975,0.0015,0.9975,0.001
+lungn4776.jpeg,888,Benign tissue,Benign tissue,0.9976,0.0017,0.9976,0.0007
+lungn503.jpeg,888,Benign tissue,Benign tissue,0.9914,0.0032,0.9914,0.0054
+lungn129.jpeg,892,Benign tissue,Benign tissue,0.9958,0.0017,0.9958,0.0024
+lungn1335.jpeg,892,Benign tissue,Benign tissue,0.9972,0.0013,0.9972,0.0015
+lungn1407.jpeg,892,Benign tissue,Benign tissue,0.9944,0.0025,0.9944,0.0032
+lungn1408.jpeg,892,Benign tissue,Benign tissue,0.996,0.0019,0.996,0.0021
+lungn1409.jpeg,892,Benign tissue,Benign tissue,0.9958,0.0022,0.9958,0.0019
+lungn1644.jpeg,892,Benign tissue,Benign tissue,0.9953,0.0018,0.9953,0.0028
+lungn1706.jpeg,892,Benign tissue,Benign tissue,0.9976,0.0011,0.9976,0.0012
+lungn192.jpeg,892,Benign tissue,Benign tissue,0.9933,0.0028,0.9933,0.0039
+lungn2014.jpeg,892,Benign tissue,Benign tissue,0.9969,0.0015,0.9969,0.0016
+lungn24.jpeg,892,Benign tissue,Benign tissue,0.9957,0.0022,0.9957,0.0021
+lungn242.jpeg,892,Benign tissue,Benign tissue,0.9949,0.0023,0.9949,0.0027
+lungn2558.jpeg,892,Benign tissue,Benign tissue,0.9953,0.0019,0.9953,0.0028
+lungn2864.jpeg,892,Benign tissue,Benign tissue,0.9948,0.0019,0.9948,0.0033
+lungn2919.jpeg,892,Benign tissue,Benign tissue,0.9934,0.0027,0.9934,0.0039
+lungn2974.jpeg,892,Benign tissue,Benign tissue,0.9955,0.002,0.9955,0.0025
+lungn3096.jpeg,892,Benign tissue,Benign tissue,0.9944,0.002,0.9944,0.0035
+lungn3389.jpeg,892,Benign tissue,Benign tissue,0.9965,0.0015,0.9965,0.002
+lungn3580.jpeg,892,Benign tissue,Benign tissue,0.9938,0.0023,0.9938,0.0039
+lungn4110.jpeg,892,Benign tissue,Benign tissue,0.9942,0.0025,0.9942,0.0033
+lungn4474.jpeg,892,Benign tissue,Benign tissue,0.9971,0.0012,0.9971,0.0018
+lungn4475.jpeg,892,Benign tissue,Benign tissue,0.9931,0.0027,0.9931,0.0043
+lungn4596.jpeg,892,Benign tissue,Benign tissue,0.9971,0.0012,0.9971,0.0018
+lungn4892.jpeg,892,Benign tissue,Benign tissue,0.9948,0.0024,0.9948,0.0028
+lungn493.jpeg,892,Benign tissue,Benign tissue,0.9939,0.0026,0.9939,0.0035
+lungn785.jpeg,892,Benign tissue,Benign tissue,0.9952,0.0021,0.9952,0.0027
+lungn1269.jpeg,895,Benign tissue,Benign tissue,0.9956,0.0013,0.9956,0.0031
+lungn1400.jpeg,895,Benign tissue,Benign tissue,0.9953,0.0018,0.9953,0.0029
+lungn1457.jpeg,895,Benign tissue,Benign tissue,0.9966,0.0015,0.9966,0.0019
+lungn1822.jpeg,895,Benign tissue,Benign tissue,0.9943,0.0015,0.9943,0.0041
+lungn186.jpeg,895,Benign tissue,Benign tissue,0.9954,0.0023,0.9954,0.0023
+lungn2008.jpeg,895,Benign tissue,Benign tissue,0.9965,0.0012,0.9965,0.0023
+lungn2367.jpeg,895,Benign tissue,Benign tissue,0.9961,0.0014,0.9961,0.0025
+lungn2493.jpeg,895,Benign tissue,Benign tissue,0.9927,0.0031,0.9927,0.0042
+lungn2554.jpeg,895,Benign tissue,Benign tissue,0.9935,0.0032,0.9935,0.0033
+lungn2555.jpeg,895,Benign tissue,Benign tissue,0.9949,0.0022,0.9949,0.0029
+lungn2670.jpeg,895,Benign tissue,Benign tissue,0.9947,0.0022,0.9947,0.0031
+lungn3031.jpeg,895,Benign tissue,Benign tissue,0.9926,0.0033,0.9926,0.0041
+lungn3032.jpeg,895,Benign tissue,Benign tissue,0.9954,0.002,0.9954,0.0027
+lungn3089.jpeg,895,Benign tissue,Benign tissue,0.9956,0.002,0.9956,0.0024
+lungn3090.jpeg,895,Benign tissue,Benign tissue,0.9913,0.0019,0.9913,0.0068
+lungn3268.jpeg,895,Benign tissue,Benign tissue,0.9944,0.0023,0.9944,0.0033
+lungn3269.jpeg,895,Benign tissue,Benign tissue,0.9945,0.0024,0.9945,0.0031
+lungn3450.jpeg,895,Benign tissue,Benign tissue,0.9965,0.0012,0.9965,0.0023
+lungn3693.jpeg,895,Benign tissue,Benign tissue,0.9937,0.0028,0.9937,0.0035
+lungn3873.jpeg,895,Benign tissue,Benign tissue,0.9943,0.0025,0.9943,0.0032
+lungn4341.jpeg,895,Benign tissue,Benign tissue,0.9945,0.0022,0.9945,0.0033
+lungn4405.jpeg,895,Benign tissue,Benign tissue,0.9939,0.0016,0.9939,0.0045
+lungn4701.jpeg,895,Benign tissue,Benign tissue,0.993,0.0029,0.993,0.0041
+lungn1388.jpeg,899,Benign tissue,Benign tissue,0.9967,0.0012,0.9967,0.0021
+lungn171.jpeg,899,Benign tissue,Benign tissue,0.9987,0.0004,0.9987,0.0009
+lungn1926.jpeg,899,Benign tissue,Benign tissue,0.997,0.0015,0.997,0.0015
+lungn1995.jpeg,899,Benign tissue,Benign tissue,0.9988,0.0007,0.9988,0.0005
+lungn2053.jpeg,899,Benign tissue,Benign tissue,0.9988,0.0006,0.9988,0.0006
+lungn2349.jpeg,899,Benign tissue,Benign tissue,0.9957,0.002,0.9957,0.0022
+lungn2597.jpeg,899,Benign tissue,Benign tissue,0.9986,0.0008,0.9986,0.0006
+lungn2722.jpeg,899,Benign tissue,Benign tissue,0.9981,0.0007,0.9981,0.0013
+lungn2848.jpeg,899,Benign tissue,Benign tissue,0.9986,0.0007,0.9986,0.0007
+lungn2894.jpeg,899,Benign tissue,Benign tissue,0.999,0.0003,0.999,0.0007
+lungn3920.jpeg,899,Benign tissue,Benign tissue,0.999,0.0004,0.999,0.0006
+lungn4389.jpeg,899,Benign tissue,Benign tissue,0.9967,0.002,0.9967,0.0014
+lungn4509.jpeg,899,Benign tissue,Benign tissue,0.9964,0.0018,0.9964,0.0018
+lungn467.jpeg,899,Benign tissue,Benign tissue,0.9977,0.0011,0.9977,0.0012
+lungn4983.jpeg,899,Benign tissue,Benign tissue,0.9988,0.0006,0.9988,0.0006
+lungn61.jpeg,899,Benign tissue,Benign tissue,0.9906,0.0038,0.9906,0.0055
+lungn1237.jpeg,907,Benign tissue,Benign tissue,0.9956,0.0017,0.9956,0.0027
+lungn1358.jpeg,907,Benign tissue,Benign tissue,0.9983,0.0005,0.9983,0.0012
+lungn1359.jpeg,907,Benign tissue,Benign tissue,0.9967,0.0017,0.9967,0.0016
+lungn2392.jpeg,907,Benign tissue,Benign tissue,0.9968,0.0018,0.9968,0.0014
+lungn2700.jpeg,907,Benign tissue,Benign tissue,0.9965,0.0015,0.9965,0.002
+lungn2759.jpeg,907,Benign tissue,Benign tissue,0.9985,0.0008,0.9985,0.0007
+lungn2993.jpeg,907,Benign tissue,Benign tissue,0.9976,0.0009,0.9976,0.0015
+lungn3538.jpeg,907,Benign tissue,Benign tissue,0.995,0.0023,0.995,0.0027
+lungn37.jpeg,907,Benign tissue,Benign tissue,0.9977,0.0014,0.9977,0.0009
+lungn3717.jpeg,907,Benign tissue,Benign tissue,0.9991,0.0005,0.9991,0.0004
+lungn4011.jpeg,907,Benign tissue,Benign tissue,0.9963,0.0023,0.9963,0.0014
+lungn4189.jpeg,907,Benign tissue,Benign tissue,0.9987,0.0007,0.9987,0.0006
+lungn4190.jpeg,907,Benign tissue,Benign tissue,0.9973,0.0009,0.9973,0.0018
+lungn4247.jpeg,907,Benign tissue,Benign tissue,0.9984,0.0006,0.9984,0.001
+lungn4369.jpeg,907,Benign tissue,Benign tissue,0.9949,0.0024,0.9949,0.0027
+lungn4848.jpeg,907,Benign tissue,Benign tissue,0.9947,0.0023,0.9947,0.003
+lungn575.jpeg,907,Benign tissue,Benign tissue,0.998,0.0008,0.998,0.0012
+lungn808.jpeg,907,Benign tissue,Benign tissue,0.9985,0.0008,0.9985,0.0007
+lungn870.jpeg,907,Benign tissue,Benign tissue,0.9973,0.001,0.9973,0.0017
+lungn871.jpeg,907,Benign tissue,Benign tissue,0.9955,0.0011,0.9955,0.0034
+lungn1111.jpeg,908,Benign tissue,Benign tissue,0.9974,0.0013,0.9974,0.0013
+lungn1345.jpeg,908,Benign tissue,Benign tissue,0.996,0.0015,0.996,0.0025
+lungn1536.jpeg,908,Benign tissue,Benign tissue,0.9957,0.002,0.9957,0.0023
+lungn2203.jpeg,908,Benign tissue,Benign tissue,0.9967,0.0016,0.9967,0.0017
+lungn2262.jpeg,908,Benign tissue,Benign tissue,0.9947,0.0013,0.9947,0.004
+lungn2322.jpeg,908,Benign tissue,Benign tissue,0.9978,0.001,0.9978,0.0012
+lungn2745.jpeg,908,Benign tissue,Benign tissue,0.9978,0.0008,0.9978,0.0013
+lungn3103.jpeg,908,Benign tissue,Benign tissue,0.9964,0.0016,0.9964,0.002
+lungn3403.jpeg,908,Benign tissue,Benign tissue,0.9943,0.0019,0.9943,0.0039
+lungn3466.jpeg,908,Benign tissue,Benign tissue,0.9969,0.0016,0.9969,0.0015
+lungn3708.jpeg,908,Benign tissue,Benign tissue,0.9942,0.0028,0.9942,0.0029
+lungn3891.jpeg,908,Benign tissue,Benign tissue,0.9963,0.0019,0.9963,0.0018
+lungn3950.jpeg,908,Benign tissue,Benign tissue,0.9971,0.0013,0.9971,0.0016
+lungn4116.jpeg,908,Benign tissue,Benign tissue,0.9959,0.0017,0.9959,0.0025
+lungn4425.jpeg,908,Benign tissue,Benign tissue,0.998,0.0011,0.998,0.001
+lungn443.jpeg,908,Benign tissue,Benign tissue,0.9945,0.002,0.9945,0.0035
+lungn444.jpeg,908,Benign tissue,Benign tissue,0.9961,0.0021,0.9961,0.0018
+lungn4839.jpeg,908,Benign tissue,Benign tissue,0.9946,0.0029,0.9946,0.0025
+lungn4840.jpeg,908,Benign tissue,Benign tissue,0.9961,0.0009,0.9961,0.003
+lungn4841.jpeg,908,Benign tissue,Benign tissue,0.9974,0.0013,0.9974,0.0013
+lungn922.jpeg,908,Benign tissue,Benign tissue,0.9982,0.0007,0.9982,0.0011
+lungn126.jpeg,909,Benign tissue,Benign tissue,0.9967,0.0014,0.9967,0.002
+lungn1640.jpeg,909,Benign tissue,Benign tissue,0.9943,0.0025,0.9943,0.0032
+lungn2498.jpeg,909,Benign tissue,Benign tissue,0.9978,0.001,0.9978,0.0012
+lungn2674.jpeg,909,Benign tissue,Benign tissue,0.996,0.0018,0.996,0.0021
+lungn2675.jpeg,909,Benign tissue,Benign tissue,0.9984,0.0005,0.9984,0.001
+lungn2860.jpeg,909,Benign tissue,Benign tissue,0.9934,0.0024,0.9934,0.0042
+lungn2861.jpeg,909,Benign tissue,Benign tissue,0.9975,0.0008,0.9975,0.0016
+lungn312.jpeg,909,Benign tissue,Benign tissue,0.9925,0.0041,0.9925,0.0035
+lungn3576.jpeg,909,Benign tissue,Benign tissue,0.9964,0.002,0.9964,0.0016
+lungn432.jpeg,909,Benign tissue,Benign tissue,0.995,0.0024,0.995,0.0026
+lungn4529.jpeg,909,Benign tissue,Benign tissue,0.9972,0.0013,0.9972,0.0015
+lungn4530.jpeg,909,Benign tissue,Benign tissue,0.9954,0.0027,0.9954,0.0019
+lungn4594.jpeg,909,Benign tissue,Benign tissue,0.996,0.0017,0.996,0.0023
+lungn491.jpeg,909,Benign tissue,Benign tissue,0.9966,0.0011,0.9966,0.0023
+lungn1074.jpeg,916,Benign tissue,Benign tissue,0.9975,0.0012,0.9975,0.0012
+lungn1188.jpeg,916,Benign tissue,Benign tissue,0.9958,0.0019,0.9958,0.0023
+lungn1370.jpeg,916,Benign tissue,Benign tissue,0.9946,0.0026,0.9946,0.0029
+lungn1491.jpeg,916,Benign tissue,Benign tissue,0.9955,0.0019,0.9955,0.0026
+lungn1618.jpeg,916,Benign tissue,Benign tissue,0.9968,0.0012,0.9968,0.0019
+lungn1911.jpeg,916,Benign tissue,Benign tissue,0.997,0.0017,0.997,0.0012
+lungn2166.jpeg,916,Benign tissue,Benign tissue,0.997,0.0019,0.997,0.0011
+lungn2223.jpeg,916,Benign tissue,Benign tissue,0.997,0.0016,0.997,0.0014
+lungn2279.jpeg,916,Benign tissue,Benign tissue,0.9971,0.0017,0.9971,0.0012
+lungn3188.jpeg,916,Benign tissue,Benign tissue,0.9968,0.0019,0.9968,0.0013
+lungn3245.jpeg,916,Benign tissue,Benign tissue,0.9961,0.0021,0.9961,0.0018
+lungn3309.jpeg,916,Benign tissue,Benign tissue,0.9926,0.0039,0.9926,0.0035
+lungn3484.jpeg,916,Benign tissue,Benign tissue,0.9941,0.0031,0.9941,0.0028
+lungn3904.jpeg,916,Benign tissue,Benign tissue,0.997,0.0016,0.997,0.0014
+lungn406.jpeg,916,Benign tissue,Benign tissue,0.9961,0.002,0.9961,0.0019
+lungn4079.jpeg,916,Benign tissue,Benign tissue,0.9964,0.0016,0.9964,0.002
+lungn4319.jpeg,916,Benign tissue,Benign tissue,0.9967,0.0018,0.9967,0.0015
+lungn456.jpeg,916,Benign tissue,Benign tissue,0.9964,0.0022,0.9964,0.0014
+lungn49.jpeg,916,Benign tissue,Benign tissue,0.9964,0.0016,0.9964,0.0021
+lungn585.jpeg,916,Benign tissue,Benign tissue,0.9947,0.0028,0.9947,0.0025
+lungn820.jpeg,916,Benign tissue,Benign tissue,0.9981,0.001,0.9981,0.0009
+lungn880.jpeg,916,Benign tissue,Benign tissue,0.9965,0.0017,0.9965,0.0018
+lungn1058.jpeg,926,Benign tissue,Benign tissue,0.9968,0.002,0.9968,0.0012
+lungn1176.jpeg,926,Benign tissue,Benign tissue,0.9986,0.0007,0.9986,0.0007
+lungn1177.jpeg,926,Benign tissue,Benign tissue,0.9967,0.0019,0.9967,0.0014
+lungn151.jpeg,926,Benign tissue,Benign tissue,0.997,0.0016,0.997,0.0015
+lungn1664.jpeg,926,Benign tissue,Benign tissue,0.9963,0.0025,0.9963,0.0013
+lungn1726.jpeg,926,Benign tissue,Benign tissue,0.9956,0.002,0.9956,0.0024
+lungn2271.jpeg,926,Benign tissue,Benign tissue,0.9969,0.0018,0.9969,0.0014
+lungn2451.jpeg,926,Benign tissue,Benign tissue,0.9971,0.0017,0.9971,0.0012
+lungn2452.jpeg,926,Benign tissue,Benign tissue,0.9895,0.0048,0.9895,0.0058
+lungn266.jpeg,926,Benign tissue,Benign tissue,0.9976,0.0017,0.9976,0.0008
+lungn2698.jpeg,926,Benign tissue,Benign tissue,0.9974,0.0014,0.9974,0.0012
+lungn2699.jpeg,926,Benign tissue,Benign tissue,0.9969,0.0018,0.9969,0.0014
+lungn3301.jpeg,926,Benign tissue,Benign tissue,0.9968,0.002,0.9968,0.0012
+lungn4070.jpeg,926,Benign tissue,Benign tissue,0.997,0.0021,0.997,0.001
+lungn4368.jpeg,926,Benign tissue,Benign tissue,0.998,0.001,0.998,0.001
+lungn688.jpeg,926,Benign tissue,Benign tissue,0.9979,0.0012,0.9979,0.0009
+lungn868.jpeg,926,Benign tissue,Benign tissue,0.9979,0.0007,0.9979,0.0013
+lungn1244.jpeg,933,Benign tissue,Benign tissue,0.9985,0.0007,0.9985,0.0008
+lungn1369.jpeg,933,Benign tissue,Benign tissue,0.9955,0.002,0.9955,0.0024
+lungn1977.jpeg,933,Benign tissue,Benign tissue,0.9925,0.0038,0.9925,0.0037
+lungn2705.jpeg,933,Benign tissue,Benign tissue,0.9918,0.0036,0.9918,0.0047
+lungn277.jpeg,933,Benign tissue,Benign tissue,0.9947,0.002,0.9947,0.0033
+lungn2832.jpeg,933,Benign tissue,Benign tissue,0.9931,0.0027,0.9931,0.0042
+lungn3001.jpeg,933,Benign tissue,Benign tissue,0.9954,0.0026,0.9954,0.002
+lungn3125.jpeg,933,Benign tissue,Benign tissue,0.996,0.0017,0.996,0.0023
+lungn3184.jpeg,933,Benign tissue,Benign tissue,0.9954,0.0023,0.9954,0.0023
+lungn3243.jpeg,933,Benign tissue,Benign tissue,0.9976,0.0014,0.9976,0.001
+lungn3244.jpeg,933,Benign tissue,Benign tissue,0.9949,0.0021,0.9949,0.003
+lungn3723.jpeg,933,Benign tissue,Benign tissue,0.9961,0.0017,0.9961,0.0021
+lungn3967.jpeg,933,Benign tissue,Benign tissue,0.9953,0.0019,0.9953,0.0027
+lungn4314.jpeg,933,Benign tissue,Benign tissue,0.996,0.0018,0.996,0.0022
+lungn4315.jpeg,933,Benign tissue,Benign tissue,0.9958,0.0019,0.9958,0.0024
+lungn4495.jpeg,933,Benign tissue,Benign tissue,0.9982,0.0008,0.9982,0.0009
+lungn4618.jpeg,933,Benign tissue,Benign tissue,0.9941,0.0029,0.9941,0.0031
+lungn4855.jpeg,933,Benign tissue,Benign tissue,0.9964,0.0016,0.9964,0.002
+lungn4923.jpeg,933,Benign tissue,Benign tissue,0.9945,0.0025,0.9945,0.003
+lungn523.jpeg,933,Benign tissue,Benign tissue,0.9952,0.0025,0.9952,0.0023
+lungn816.jpeg,933,Benign tissue,Benign tissue,0.9949,0.0022,0.9949,0.0029
+lungn1034.jpeg,945,Benign tissue,Benign tissue,0.9906,0.0034,0.9906,0.006
+lungn1702.jpeg,945,Benign tissue,Benign tissue,0.9896,0.003,0.9896,0.0074
+lungn183.jpeg,945,Benign tissue,Benign tissue,0.992,0.0022,0.992,0.0058
+lungn184.jpeg,945,Benign tissue,Benign tissue,0.9977,0.0013,0.9977,0.001
+lungn2366.jpeg,945,Benign tissue,Benign tissue,0.9906,0.0034,0.9906,0.006
+lungn2492.jpeg,945,Benign tissue,Benign tissue,0.9962,0.0011,0.9962,0.0027
+lungn2910.jpeg,945,Benign tissue,Benign tissue,0.996,0.002,0.996,0.002
+lungn3815.jpeg,945,Benign tissue,Benign tissue,0.9979,0.0015,0.9979,0.0006
+lungn553.jpeg,945,Benign tissue,Benign tissue,0.9784,0.0042,0.9784,0.0174
+lungn724.jpeg,945,Benign tissue,Benign tissue,0.9897,0.0042,0.9897,0.0062
+lungn73.jpeg,945,Benign tissue,Benign tissue,0.9968,0.0019,0.9968,0.0014
+lungn845.jpeg,945,Benign tissue,Benign tissue,0.9966,0.0018,0.9966,0.0016
+lungn1032.jpeg,956,Benign tissue,Benign tissue,0.9976,0.001,0.9976,0.0013
+lungn1331.jpeg,956,Benign tissue,Benign tissue,0.9956,0.0022,0.9956,0.0022
+lungn1698.jpeg,956,Benign tissue,Benign tissue,0.9963,0.0016,0.9963,0.0021
+lungn178.jpeg,956,Benign tissue,Benign tissue,0.9902,0.0017,0.9902,0.0081
+lungn179.jpeg,956,Benign tissue,Benign tissue,0.9938,0.0013,0.9938,0.0049
+lungn2243.jpeg,956,Benign tissue,Benign tissue,0.9955,0.0013,0.9955,0.0032
+lungn2244.jpeg,956,Benign tissue,Benign tissue,0.9973,0.0011,0.9973,0.0016
+lungn2365.jpeg,956,Benign tissue,Benign tissue,0.9964,0.0012,0.9964,0.0025
+lungn2430.jpeg,956,Benign tissue,Benign tissue,0.9972,0.0015,0.9972,0.0013
+lungn2553.jpeg,956,Benign tissue,Benign tissue,0.9964,0.0012,0.9964,0.0025
+lungn2666.jpeg,956,Benign tissue,Benign tissue,0.9975,0.001,0.9975,0.0015
+lungn2667.jpeg,956,Benign tissue,Benign tissue,0.9969,0.0019,0.9969,0.0012
+lungn2732.jpeg,956,Benign tissue,Benign tissue,0.9976,0.001,0.9976,0.0013
+lungn3449.jpeg,956,Benign tissue,Benign tissue,0.9985,0.0007,0.9985,0.0008
+lungn365.jpeg,956,Benign tissue,Benign tissue,0.9962,0.0009,0.9962,0.0029
+lungn3688.jpeg,956,Benign tissue,Benign tissue,0.9977,0.0013,0.9977,0.001
+lungn3813.jpeg,956,Benign tissue,Benign tissue,0.9968,0.0014,0.9968,0.0018
+lungn428.jpeg,956,Benign tissue,Benign tissue,0.9943,0.0024,0.9943,0.0034
+lungn4764.jpeg,956,Benign tissue,Benign tissue,0.9968,0.0012,0.9968,0.0021
+lungn4821.jpeg,956,Benign tissue,Benign tissue,0.9954,0.0011,0.9954,0.0034
+lungn4885.jpeg,956,Benign tissue,Benign tissue,0.9915,0.0015,0.9915,0.007
+lungn4886.jpeg,956,Benign tissue,Benign tissue,0.9856,0.0011,0.9856,0.0133
+lungn546.jpeg,956,Benign tissue,Benign tissue,0.9959,0.0011,0.9959,0.003
+lungn615.jpeg,956,Benign tissue,Benign tissue,0.9979,0.0012,0.9979,0.0009
+lungn1377.jpeg,965,Benign tissue,Benign tissue,0.9968,0.0014,0.9968,0.0019
+lungn1378.jpeg,965,Benign tissue,Benign tissue,0.9957,0.0021,0.9957,0.0021
+lungn1496.jpeg,965,Benign tissue,Benign tissue,0.9969,0.0015,0.9969,0.0017
+lungn2042.jpeg,965,Benign tissue,Benign tissue,0.998,0.0009,0.998,0.0011
+lungn2284.jpeg,965,Benign tissue,Benign tissue,0.9966,0.0017,0.9966,0.0017
+lungn2345.jpeg,965,Benign tissue,Benign tissue,0.9967,0.0014,0.9967,0.0019
+lungn2528.jpeg,965,Benign tissue,Benign tissue,0.9964,0.0017,0.9964,0.0018
+lungn2886.jpeg,965,Benign tissue,Benign tissue,0.9985,0.0007,0.9985,0.0008
+lungn3314.jpeg,965,Benign tissue,Benign tissue,0.9974,0.0009,0.9974,0.0016
+lungn3366.jpeg,965,Benign tissue,Benign tissue,0.9986,0.0004,0.9986,0.001
+lungn3490.jpeg,965,Benign tissue,Benign tissue,0.998,0.0009,0.998,0.0011
+lungn3615.jpeg,965,Benign tissue,Benign tissue,0.9986,0.0006,0.9986,0.0007
+lungn3784.jpeg,965,Benign tissue,Benign tissue,0.9984,0.0008,0.9984,0.0009
+lungn4801.jpeg,965,Benign tissue,Benign tissue,0.9994,0.0002,0.9994,0.0004
+lungn4866.jpeg,965,Benign tissue,Benign tissue,0.9971,0.001,0.9971,0.0018
+lungn55.jpeg,965,Benign tissue,Benign tissue,0.9974,0.0009,0.9974,0.0016
+lungn760.jpeg,965,Benign tissue,Benign tissue,0.9975,0.001,0.9975,0.0015
+lungn119.jpeg,968,Benign tissue,Benign tissue,0.9976,0.0009,0.9976,0.0014
+lungn1321.jpeg,968,Benign tissue,Benign tissue,0.9976,0.0009,0.9976,0.0015
+lungn1869.jpeg,968,Benign tissue,Benign tissue,0.9964,0.0017,0.9964,0.0019
+lungn2186.jpeg,968,Benign tissue,Benign tissue,0.9982,0.001,0.9982,0.0008
+lungn2359.jpeg,968,Benign tissue,Benign tissue,0.9989,0.0005,0.9989,0.0007
+lungn2428.jpeg,968,Benign tissue,Benign tissue,0.9961,0.0015,0.9961,0.0024
+lungn2487.jpeg,968,Benign tissue,Benign tissue,0.9962,0.0016,0.9962,0.0022
+lungn2728.jpeg,968,Benign tissue,Benign tissue,0.9957,0.0016,0.9957,0.0026
+lungn3085.jpeg,968,Benign tissue,Benign tissue,0.9987,0.0006,0.9987,0.0007
+lungn3264.jpeg,968,Benign tissue,Benign tissue,0.9976,0.0007,0.9976,0.0017
+lungn3382.jpeg,968,Benign tissue,Benign tissue,0.9967,0.0013,0.9967,0.0019
+lungn3681.jpeg,968,Benign tissue,Benign tissue,0.9957,0.0016,0.9957,0.0026
+lungn4280.jpeg,968,Benign tissue,Benign tissue,0.9982,0.001,0.9982,0.0008
+lungn4577.jpeg,968,Benign tissue,Benign tissue,0.9973,0.0012,0.9973,0.0015
+lungn480.jpeg,968,Benign tissue,Benign tissue,0.9977,0.0005,0.9977,0.0018
+lungn775.jpeg,968,Benign tissue,Benign tissue,0.998,0.0008,0.998,0.0012
+lungn835.jpeg,968,Benign tissue,Benign tissue,0.9965,0.0017,0.9965,0.0018
+lungn836.jpeg,968,Benign tissue,Benign tissue,0.9968,0.0011,0.9968,0.0022
+lungn963.jpeg,968,Benign tissue,Benign tissue,0.9978,0.0006,0.9978,0.0016
+lungn1252.jpeg,970,Benign tissue,Benign tissue,0.9975,0.0014,0.9975,0.0011
+lungn1558.jpeg,970,Benign tissue,Benign tissue,0.9948,0.0027,0.9948,0.0025
+lungn1674.jpeg,970,Benign tissue,Benign tissue,0.9983,0.0009,0.9983,0.0008
+lungn1983.jpeg,970,Benign tissue,Benign tissue,0.9987,0.0007,0.9987,0.0006
+lungn2285.jpeg,970,Benign tissue,Benign tissue,0.9979,0.0012,0.9979,0.0009
+lungn2529.jpeg,970,Benign tissue,Benign tissue,0.9957,0.0018,0.9957,0.0025
+lungn2591.jpeg,970,Benign tissue,Benign tissue,0.9983,0.0008,0.9983,0.0009
+lungn2957.jpeg,970,Benign tissue,Benign tissue,0.9975,0.0014,0.9975,0.0011
+lungn3064.jpeg,970,Benign tissue,Benign tissue,0.9986,0.0009,0.9986,0.0006
+lungn3367.jpeg,970,Benign tissue,Benign tissue,0.9978,0.0011,0.9978,0.001
+lungn3556.jpeg,970,Benign tissue,Benign tissue,0.9976,0.0015,0.9976,0.0009
+lungn4323.jpeg,970,Benign tissue,Benign tissue,0.9975,0.0014,0.9975,0.0011
+lungn4381.jpeg,970,Benign tissue,Benign tissue,0.9971,0.0018,0.9971,0.0012
+lungn4626.jpeg,970,Benign tissue,Benign tissue,0.9957,0.0018,0.9957,0.0025
+lungn4675.jpeg,970,Benign tissue,Benign tissue,0.9954,0.0028,0.9954,0.0018
+lungn528.jpeg,970,Benign tissue,Benign tissue,0.9974,0.0017,0.9974,0.0009
+lungn56.jpeg,970,Benign tissue,Benign tissue,0.9982,0.0008,0.9982,0.001
+lungn1040.jpeg,971,Benign tissue,Benign tissue,0.9877,0.0014,0.9877,0.0109
+lungn1275.jpeg,971,Benign tissue,Benign tissue,0.9912,0.0015,0.9912,0.0074
+lungn132.jpeg,971,Benign tissue,Benign tissue,0.9438,0.0037,0.9438,0.0526
+lungn1410.jpeg,971,Benign tissue,Benign tissue,0.9932,0.0013,0.9932,0.0055
+lungn1466.jpeg,971,Benign tissue,Benign tissue,0.9957,0.0009,0.9957,0.0034
+lungn1825.jpeg,971,Benign tissue,Benign tissue,0.989,0.0011,0.989,0.01
+lungn2079.jpeg,971,Benign tissue,Benign tissue,0.993,0.0021,0.993,0.0049
+lungn2440.jpeg,971,Benign tissue,Benign tissue,0.9774,0.002,0.9774,0.0206
+lungn2621.jpeg,971,Benign tissue,Benign tissue,0.9859,0.0017,0.9859,0.0125
+lungn2622.jpeg,971,Benign tissue,Benign tissue,0.9978,0.0004,0.9978,0.0017
+lungn2805.jpeg,971,Benign tissue,Benign tissue,0.9875,0.0018,0.9875,0.0106
+lungn3034.jpeg,971,Benign tissue,Benign tissue,0.9895,0.0023,0.9895,0.0082
+lungn3393.jpeg,971,Benign tissue,Benign tissue,0.993,0.0021,0.993,0.0049
+lungn3581.jpeg,971,Benign tissue,Benign tissue,0.9869,0.0016,0.9869,0.0115
+lungn3939.jpeg,971,Benign tissue,Benign tissue,0.9729,0.0026,0.9729,0.0245
+lungn3940.jpeg,971,Benign tissue,Benign tissue,0.9974,0.0006,0.9974,0.002
+lungn4054.jpeg,971,Benign tissue,Benign tissue,0.9922,0.0023,0.9922,0.0056
+lungn4235.jpeg,971,Benign tissue,Benign tissue,0.9942,0.0018,0.9942,0.0041
+lungn4348.jpeg,971,Benign tissue,Benign tissue,0.9941,0.0012,0.9941,0.0047
+lungn4598.jpeg,971,Benign tissue,Benign tissue,0.9832,0.0015,0.9832,0.0153
+lungn4995.jpeg,971,Benign tissue,Benign tissue,0.9756,0.0021,0.9756,0.0223
+lungn623.jpeg,971,Benign tissue,Benign tissue,0.9737,0.0027,0.9737,0.0235
+lungn913.jpeg,971,Benign tissue,Benign tissue,0.9812,0.0019,0.9812,0.0169
+lungn1172.jpeg,980,Benign tissue,Benign tissue,0.9984,0.0007,0.9984,0.001
+lungn1541.jpeg,980,Benign tissue,Benign tissue,0.9975,0.0012,0.9975,0.0013
+lungn1660.jpeg,980,Benign tissue,Benign tissue,0.9983,0.001,0.9983,0.0007
+lungn1724.jpeg,980,Benign tissue,Benign tissue,0.9979,0.0008,0.9979,0.0013
+lungn2817.jpeg,980,Benign tissue,Benign tissue,0.997,0.0014,0.997,0.0016
+lungn3299.jpeg,980,Benign tissue,Benign tissue,0.9972,0.001,0.9972,0.0017
+lungn3712.jpeg,980,Benign tissue,Benign tissue,0.9981,0.001,0.9981,0.0009
+lungn3772.jpeg,980,Benign tissue,Benign tissue,0.9957,0.0012,0.9957,0.0032
+lungn4306.jpeg,980,Benign tissue,Benign tissue,0.9974,0.0008,0.9974,0.0017
+lungn446.jpeg,980,Benign tissue,Benign tissue,0.9981,0.001,0.9981,0.0009
+lungn573.jpeg,980,Benign tissue,Benign tissue,0.9981,0.0012,0.9981,0.0007
+lungn633.jpeg,980,Benign tissue,Benign tissue,0.997,0.001,0.997,0.0019
+lungn93.jpeg,980,Benign tissue,Benign tissue,0.9983,0.0006,0.9983,0.0011
+lungn2160.jpeg,981,Benign tissue,Benign tissue,0.9965,0.0021,0.9965,0.0015
+lungn2578.jpeg,981,Benign tissue,Benign tissue,0.9963,0.0006,0.9963,0.0032
+lungn2579.jpeg,981,Benign tissue,Benign tissue,0.9985,0.0006,0.9985,0.0009
+lungn2641.jpeg,981,Benign tissue,Benign tissue,0.997,0.0013,0.997,0.0017
+lungn276.jpeg,981,Benign tissue,Benign tissue,0.9978,0.0007,0.9978,0.0015
+lungn2883.jpeg,981,Benign tissue,Benign tissue,0.9932,0.0012,0.9932,0.0056
+lungn3607.jpeg,981,Benign tissue,Benign tissue,0.998,0.0006,0.998,0.0014
+lungn3841.jpeg,981,Benign tissue,Benign tissue,0.9922,0.0035,0.9922,0.0043
+lungn403.jpeg,981,Benign tissue,Benign tissue,0.9964,0.0013,0.9964,0.0023
+lungn4435.jpeg,981,Benign tissue,Benign tissue,0.9957,0.0006,0.9957,0.0037
+lungn4730.jpeg,981,Benign tissue,Benign tissue,0.9946,0.0009,0.9946,0.0045
+lungn4731.jpeg,981,Benign tissue,Benign tissue,0.9976,0.0014,0.9976,0.001
+lungn4921.jpeg,981,Benign tissue,Benign tissue,0.997,0.0011,0.997,0.0019
+lungn584.jpeg,981,Benign tissue,Benign tissue,0.9937,0.003,0.9937,0.0033
+lungn1216.jpeg,990,Benign tissue,Benign tissue,0.9953,0.002,0.9953,0.0027
+lungn1334.jpeg,990,Benign tissue,Benign tissue,0.9984,0.0009,0.9984,0.0008
+lungn1403.jpeg,990,Benign tissue,Benign tissue,0.9962,0.0019,0.9962,0.0019
+lungn1462.jpeg,990,Benign tissue,Benign tissue,0.9983,0.001,0.9983,0.0007
+lungn1641.jpeg,990,Benign tissue,Benign tissue,0.9967,0.0014,0.9967,0.0019
+lungn1704.jpeg,990,Benign tissue,Benign tissue,0.9959,0.0022,0.9959,0.002
+lungn2011.jpeg,990,Benign tissue,Benign tissue,0.9959,0.0017,0.9959,0.0024
+lungn2436.jpeg,990,Benign tissue,Benign tissue,0.995,0.003,0.995,0.002
+lungn2971.jpeg,990,Benign tissue,Benign tissue,0.9977,0.0013,0.9977,0.001
+lungn3217.jpeg,990,Benign tissue,Benign tissue,0.9962,0.002,0.9962,0.0018
+lungn3218.jpeg,990,Benign tissue,Benign tissue,0.9958,0.0017,0.9958,0.0025
+lungn3274.jpeg,990,Benign tissue,Benign tissue,0.9953,0.0026,0.9953,0.0021
+lungn4595.jpeg,990,Benign tissue,Benign tissue,0.9964,0.002,0.9964,0.0016
+lungscc1003.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9764,0.021,0.0025,0.9764
+lungscc1004.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0031,0.0008,0.9961
+lungscc1245.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9938,0.005,0.0013,0.9938
+lungscc1473.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.994,0.0054,0.0006,0.994
+lungscc1474.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9912,0.0074,0.0014,0.9912
+lungscc1528.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9573,0.0408,0.0019,0.9573
+lungscc2192.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.0033,0.0015,0.9953
+lungscc2371.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9797,0.019,0.0014,0.9797
+lungscc2552.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9852,0.0121,0.0027,0.9852
+lungscc2683.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9914,0.0072,0.0015,0.9914
+lungscc2684.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9853,0.0131,0.0016,0.9853
+lungscc3213.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9923,0.0063,0.0015,0.9923
+lungscc326.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0017,0.0006,0.9977
+lungscc3567.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9896,0.0089,0.0015,0.9896
+lungscc3626.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9914,0.0072,0.0015,0.9914
+lungscc3683.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9952,0.0027,0.0021,0.9952
+lungscc3746.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9882,0.0094,0.0024,0.9882
+lungscc4220.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0029,0.002,0.9951
+lungscc4277.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9772,0.0209,0.0019,0.9772
+lungscc4557.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.976,0.0212,0.0028,0.976
+lungscc524.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.0049,0.001,0.9942
+lungscc525.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.994,0.0054,0.0006,0.994
+lungscc760.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0031,0.0008,0.9961
+lungscc821.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9927,0.0065,0.0008,0.9927
+lungscc91.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0029,0.0013,0.9958
+lungscc952.jpeg,998,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0019,0.0011,0.997
+lungscc1114.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.7892,0.2046,0.0061,0.7892
+lungscc1169.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9741,0.0239,0.002,0.9741
+lungscc1402.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.505,0.505,0.0078,0.4872
+lungscc1462.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.8611,0.8611,0.0043,0.1346
+lungscc1512.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.7558,0.2405,0.0037,0.7558
+lungscc1583.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9443,0.0521,0.0036,0.9443
+lungscc1584.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9109,0.0839,0.0052,0.9109
+lungscc1699.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9129,0.0816,0.0055,0.9129
+lungscc1940.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.505,0.505,0.0078,0.4872
+lungscc198.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.8542,0.8542,0.0041,0.1417
+lungscc2054.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.8441,0.1493,0.0066,0.8441
+lungscc2111.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.7679,0.7679,0.0029,0.2292
+lungscc2410.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.7438,0.2493,0.0068,0.7438
+lungscc3138.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.6659,0.6659,0.0065,0.3276
+lungscc3548.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9741,0.0227,0.0031,0.9741
+lungscc3549.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.5521,0.4431,0.0048,0.5521
+lungscc3605.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9601,0.035,0.0049,0.9601
+lungscc371.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.6236,0.3686,0.0078,0.6236
+lungscc4199.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9131,0.0825,0.0044,0.9131
+lungscc437.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.5294,0.4649,0.0057,0.5294
+lungscc4433.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9271,0.0681,0.0048,0.9271
+lungscc4543.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.9849,0.9849,0.0023,0.0128
+lungscc4774.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.7956,0.1994,0.0051,0.7956
+lungscc863.jpeg,999,Squamous cell carcinoma,Adenocarcinoma,0.6517,0.6517,0.0036,0.3447
+lungscc864.jpeg,999,Squamous cell carcinoma,Squamous cell carcinoma,0.9491,0.0474,0.0035,0.9491
+lungscc1592.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9917,0.0037,0.0046,0.9917
+lungscc1825.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0018,0.0016,0.9965
+lungscc2544.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9937,0.0027,0.0037,0.9937
+lungscc263.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0017,0.0021,0.9963
+lungscc2672.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0026,0.0034,0.9941
+lungscc2733.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0007,0.0016,0.9977
+lungscc2959.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0018,0.0027,0.9955
+lungscc3148.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0018,0.0014,0.9968
+lungscc3496.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0011,0.0023,0.9966
+lungscc3615.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.002,0.0017,0.9963
+lungscc3616.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9956,0.002,0.0025,0.9956
+lungscc3976.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0013,0.0021,0.9966
+lungscc4.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0016,0.0016,0.9968
+lungscc4032.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0013,0.0022,0.9965
+lungscc4155.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0018,0.0016,0.9966
+lungscc4271.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9943,0.0025,0.0032,0.9943
+lungscc4909.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0018,0.0024,0.9958
+lungscc511.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0011,0.0017,0.9972
+lungscc814.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0015,0.0022,0.9963
+lungscc942.jpeg,1001,Squamous cell carcinoma,Squamous cell carcinoma,0.9925,0.0028,0.0047,0.9925
+lungscc1155.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0019,0.0012,0.9969
+lungscc1384.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.994,0.0044,0.0016,0.994
+lungscc1681.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9862,0.0127,0.0011,0.9862
+lungscc184.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9935,0.0061,0.0004,0.9935
+lungscc1865.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0016,0.0007,0.9977
+lungscc2278.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0049,0.0007,0.9944
+lungscc2330.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9845,0.0146,0.0009,0.9845
+lungscc2814.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9825,0.0167,0.0009,0.9825
+lungscc3532.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9952,0.0041,0.0007,0.9952
+lungscc3590.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9875,0.0113,0.0011,0.9875
+lungscc4062.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0029,0.0005,0.9966
+lungscc4124.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0019,0.0008,0.9973
+lungscc4185.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0038,0.0011,0.9951
+lungscc4186.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9912,0.0079,0.0009,0.9912
+lungscc4362.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0033,0.0007,0.996
+lungscc4417.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9882,0.011,0.0008,0.9882
+lungscc4594.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9889,0.0106,0.0005,0.9889
+lungscc4702.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9984,0.0011,0.0005,0.9984
+lungscc665.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0018,0.0005,0.9977
+lungscc907.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0022,0.0009,0.9969
+lungscc908.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0038,0.0011,0.9951
+lungscc909.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0021,0.0015,0.9964
+lungscc973.jpeg,1009,Squamous cell carcinoma,Squamous cell carcinoma,0.9986,0.0008,0.0006,0.9986
+lungscc1419.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0018,0.002,0.9962
+lungscc214.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0018,0.0009,0.9973
+lungscc2255.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0016,0.0011,0.9973
+lungscc2679.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9923,0.0042,0.0034,0.9923
+lungscc269.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9929,0.0038,0.0033,0.9929
+lungscc3028.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.0031,0.0028,0.9942
+lungscc3088.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0015,0.0014,0.9971
+lungscc3155.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0022,0.0011,0.9967
+lungscc3206.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9931,0.0039,0.003,0.9931
+lungscc3207.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.0009,0.0013,0.9978
+lungscc3338.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.0009,0.0013,0.9978
+lungscc3861.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.002,0.0011,0.997
+lungscc3862.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0018,0.0021,0.9961
+lungscc390.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9943,0.003,0.0027,0.9943
+lungscc4100.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0022,0.0014,0.9964
+lungscc4162.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0027,0.0023,0.9949
+lungscc4860.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9932,0.0036,0.0031,0.9932
+lungscc567.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.0025,0.0022,0.9953
+lungscc568.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0023,0.0015,0.9962
+lungscc755.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0019,0.0021,0.996
+lungscc820.jpeg,1013,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0016,0.0017,0.9967
+lungscc144.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.0018,0.0028,0.9953
+lungscc145.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0019,0.0012,0.9969
+lungscc1517.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0015,0.0023,0.9962
+lungscc1819.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9943,0.0022,0.0035,0.9943
+lungscc204.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0014,0.0015,0.9971
+lungscc205.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0011,0.0014,0.9974
+lungscc2059.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0013,0.0019,0.9968
+lungscc21.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0019,0.0017,0.9964
+lungscc2183.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0019,0.002,0.9961
+lungscc22.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0013,0.0021,0.9966
+lungscc2415.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0018,0.002,0.9962
+lungscc2665.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0022,0.0023,0.9955
+lungscc2728.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0014,0.0013,0.9972
+lungscc3379.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0014,0.002,0.9966
+lungscc3729.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0021,0.0022,0.9957
+lungscc4545.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0017,0.0019,0.9964
+lungscc507.jpeg,1021,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0012,0.0015,0.9972
+lungscc1096.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.001,0.001,0.998
+lungscc1333.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0027,0.0015,0.9958
+lungscc1742.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9813,0.0162,0.0025,0.9813
+lungscc2230.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9914,0.0074,0.0012,0.9914
+lungscc2337.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9914,0.0066,0.002,0.9914
+lungscc246.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0016,0.0014,0.997
+lungscc2581.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9605,0.0361,0.0034,0.9605
+lungscc2877.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.0007,0.0009,0.9983
+lungscc3303.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9266,0.0695,0.0039,0.9266
+lungscc3534.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0014,0.0011,0.9975
+lungscc3535.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0023,0.0018,0.9959
+lungscc3594.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0013,0.0018,0.9969
+lungscc3943.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0029,0.0028,0.9944
+lungscc4305.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0011,0.0009,0.998
+lungscc4363.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9446,0.0508,0.0046,0.9446
+lungscc4595.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0011,0.002,0.997
+lungscc4761.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9914,0.0074,0.0012,0.9914
+lungscc488.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9807,0.0166,0.0026,0.9807
+lungscc59.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0017,0.0028,0.9955
+lungscc730.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0034,0.0022,0.9944
+lungscc849.jpeg,1026,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0009,0.0011,0.998
+lungscc1105.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0018,0.0019,0.9963
+lungscc1282.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0013,0.0012,0.9975
+lungscc1393.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0013,0.002,0.9968
+lungscc1573.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0016,0.0016,0.9968
+lungscc2047.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9921,0.0028,0.0051,0.9921
+lungscc3420.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.002,0.0018,0.9962
+lungscc3718.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9932,0.0028,0.0041,0.9932
+lungscc3787.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0008,0.0012,0.998
+lungscc3788.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9924,0.0026,0.005,0.9924
+lungscc4253.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0014,0.0027,0.9958
+lungscc4254.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0017,0.0019,0.9964
+lungscc4713.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0014,0.0036,0.9951
+lungscc4829.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9927,0.0024,0.0049,0.9927
+lungscc617.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0013,0.0019,0.9968
+lungscc618.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.001,0.0021,0.997
+lungscc66.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0008,0.001,0.9982
+lungscc67.jpeg,1030,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0012,0.0016,0.9971
+lungscc149.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0029,0.0008,0.9963
+lungscc1888.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0025,0.0005,0.997
+lungscc2002.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0016,0.0008,0.9976
+lungscc2248.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0025,0.0012,0.9964
+lungscc2419.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0025,0.0012,0.9964
+lungscc2778.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0021,0.0005,0.9973
+lungscc2954.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0012,0.0008,0.998
+lungscc3020.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0048,0.0007,0.9945
+lungscc3672.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0028,0.0005,0.9967
+lungscc3673.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0027,0.0009,0.9964
+lungscc3797.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0012,0.0006,0.9982
+lungscc3798.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.004,0.0009,0.9951
+lungscc3911.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0018,0.0006,0.9977
+lungscc3975.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0015,0.0007,0.9977
+lungscc4327.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9939,0.0053,0.0009,0.9939
+lungscc4436.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.992,0.0072,0.0009,0.992
+lungscc4437.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0032,0.0007,0.9961
+lungscc4552.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0017,0.0009,0.9974
+lungscc4670.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0032,0.0009,0.9959
+lungscc4671.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0052,0.0007,0.9941
+lungscc4672.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9854,0.0136,0.001,0.9854
+lungscc4963.jpeg,1040,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.004,0.0009,0.9951
+lungscc1112.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0032,0.0005,0.9963
+lungscc1581.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9926,0.0066,0.0008,0.9926
+lungscc1695.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9931,0.0062,0.0007,0.9931
+lungscc1696.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9898,0.0094,0.0008,0.9898
+lungscc197.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9948,0.0044,0.0009,0.9948
+lungscc2354.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9931,0.0061,0.0009,0.9931
+lungscc2467.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9868,0.0123,0.0008,0.9868
+lungscc2468.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9819,0.0174,0.0008,0.9819
+lungscc2595.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9675,0.0315,0.001,0.9675
+lungscc312.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0013,0.0006,0.9981
+lungscc3192.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9896,0.0099,0.0004,0.9896
+lungscc3253.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9912,0.0082,0.0006,0.9912
+lungscc3369.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9823,0.0168,0.0009,0.9823
+lungscc3482.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9855,0.0141,0.0004,0.9855
+lungscc3721.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0048,0.0008,0.9944
+lungscc4024.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9795,0.0199,0.0007,0.9795
+lungscc4082.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0044,0.0006,0.995
+lungscc4143.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9857,0.0136,0.0007,0.9857
+lungscc4258.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9919,0.0074,0.0007,0.9919
+lungscc4489.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9917,0.0078,0.0005,0.9917
+lungscc4837.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9721,0.027,0.001,0.9721
+lungscc4893.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9897,0.0097,0.0006,0.9897
+lungscc4952.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9703,0.0287,0.001,0.9703
+lungscc676.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9895,0.0096,0.0009,0.9895
+lungscc73.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9712,0.0274,0.0014,0.9712
+lungscc74.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.982,0.0174,0.0006,0.982
+lungscc75.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9922,0.0075,0.0003,0.9922
+lungscc927.jpeg,1041,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0026,0.0009,0.9965
+lungscc1094.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0015,0.0018,0.9967
+lungscc1562.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0012,0.0015,0.9973
+lungscc1926.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0015,0.0013,0.9972
+lungscc2154.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0019,0.0032,0.9949
+lungscc2396.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0016,0.0021,0.9963
+lungscc2458.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0015,0.0016,0.9969
+lungscc2641.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0013,0.0016,0.997
+lungscc2874.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.002,0.0011,0.997
+lungscc2999.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0034,0.0009,0.9957
+lungscc300.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0017,0.0021,0.9962
+lungscc3592.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0014,0.002,0.9965
+lungscc4645.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0014,0.002,0.9966
+lungscc4646.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.001,0.002,0.997
+lungscc4819.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.002,0.0014,0.9966
+lungscc4995.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.002,0.0013,0.9967
+lungscc784.jpeg,1062,Squamous cell carcinoma,Squamous cell carcinoma,0.9696,0.0278,0.0026,0.9696
+lungscc104.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9825,0.0152,0.0023,0.9825
+lungscc1319.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.5379,0.4599,0.0022,0.5379
+lungscc1437.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.9713,0.9713,0.0026,0.0261
+lungscc1786.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.6528,0.3399,0.0072,0.6528
+lungscc2033.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.6192,0.6192,0.0041,0.3767
+lungscc2092.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.8803,0.8803,0.0054,0.1143
+lungscc2143.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.942,0.056,0.002,0.942
+lungscc234.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9878,0.0105,0.0018,0.9878
+lungscc2450.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9799,0.0188,0.0013,0.9799
+lungscc2807.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9738,0.0242,0.002,0.9738
+lungscc2985.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.897,0.897,0.0068,0.0962
+lungscc3046.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.8761,0.8761,0.0025,0.1214
+lungscc3047.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9759,0.0223,0.0019,0.9759
+lungscc3578.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.9626,0.9626,0.0024,0.035
+lungscc3766.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9429,0.0549,0.0022,0.9429
+lungscc3888.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.9743,0.9743,0.0021,0.0236
+lungscc412.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9873,0.0103,0.0024,0.9873
+lungscc4295.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.7277,0.7277,0.0053,0.2669
+lungscc4353.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.991,0.0077,0.0013,0.991
+lungscc4464.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.9811,0.9811,0.0021,0.0167
+lungscc472.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.7594,0.7594,0.0049,0.2357
+lungscc4809.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9905,0.0081,0.0014,0.9905
+lungscc4978.jpeg,1064,Squamous cell carcinoma,Adenocarcinoma,0.9623,0.9623,0.0016,0.036
+lungscc895.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.9759,0.0223,0.0019,0.9759
+lungscc896.jpeg,1064,Squamous cell carcinoma,Squamous cell carcinoma,0.8759,0.1206,0.0035,0.8759
+lungscc1050.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0016,0.001,0.9973
+lungscc1173.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0032,0.0024,0.9944
+lungscc1880.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.003,0.0012,0.9958
+lungscc1881.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0014,0.0012,0.9974
+lungscc2359.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0027,0.0011,0.9961
+lungscc2952.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0019,0.0013,0.9968
+lungscc3016.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.002,0.0008,0.9972
+lungscc316.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0028,0.0017,0.9955
+lungscc3198.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0015,0.0006,0.9979
+lungscc3255.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0019,0.0015,0.9966
+lungscc376.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0021,0.0013,0.9966
+lungscc377.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0019,0.0011,0.997
+lungscc4086.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0018,0.0011,0.9971
+lungscc4372.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0016,0.001,0.9973
+lungscc4777.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0015,0.0017,0.9968
+lungscc4958.jpeg,1066,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.0025,0.0022,0.9953
+lungscc1232.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0012,0.0009,0.9979
+lungscc1641.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0011,0.001,0.998
+lungscc1642.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0016,0.0007,0.9977
+lungscc1887.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0025,0.0014,0.9961
+lungscc2361.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9948,0.0033,0.0019,0.9948
+lungscc3199.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9986,0.0006,0.0008,0.9986
+lungscc3432.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0015,0.0012,0.9974
+lungscc3732.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.002,0.0011,0.9969
+lungscc3973.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.002,0.0016,0.9964
+lungscc4091.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.0012,0.001,0.9978
+lungscc4269.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0013,0.0009,0.9977
+lungscc4325.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0019,0.0009,0.9972
+lungscc4326.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0025,0.0013,0.9961
+lungscc558.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9952,0.0029,0.0019,0.9952
+lungscc870.jpeg,1071,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0011,0.0007,0.9982
+lungscc1005.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9989,0.0006,0.0004,0.9989
+lungscc1006.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0021,0.0013,0.9965
+lungscc1246.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.005,0.0008,0.9942
+lungscc1529.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0017,0.0016,0.9967
+lungscc1771.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0024,0.0015,0.9961
+lungscc1900.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9943,0.0047,0.001,0.9943
+lungscc2310.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0032,0.0006,0.9961
+lungscc2372.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0019,0.0018,0.9963
+lungscc2685.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0021,0.0013,0.9967
+lungscc274.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0038,0.0011,0.995
+lungscc275.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0013,0.0015,0.9972
+lungscc276.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.0023,0.003,0.9947
+lungscc2844.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0015,0.0009,0.9975
+lungscc3030.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0015,0.0014,0.9971
+lungscc3159.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0017,0.0014,0.9969
+lungscc3267.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0013,0.0008,0.9979
+lungscc327.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.0045,0.0008,0.9947
+lungscc3440.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0015,0.0017,0.9968
+lungscc4221.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0017,0.0011,0.9972
+lungscc4338.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0009,0.0019,0.9972
+lungscc526.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0016,0.0024,0.996
+lungscc92.jpeg,1077,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0019,0.0016,0.9965
+lungscc1264.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0024,0.0007,0.9969
+lungscc1553.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0015,0.0005,0.9979
+lungscc1613.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0034,0.0013,0.9954
+lungscc1673.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0015,0.0006,0.998
+lungscc1733.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9984,0.0012,0.0004,0.9984
+lungscc1734.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0014,0.0004,0.9982
+lungscc174.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9985,0.001,0.0006,0.9985
+lungscc2224.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0015,0.0005,0.998
+lungscc2384.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.001,0.0006,0.9983
+lungscc3048.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0037,0.0014,0.9949
+lungscc3049.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0044,0.0007,0.9949
+lungscc3106.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0012,0.0007,0.9981
+lungscc3279.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0016,0.0008,0.9977
+lungscc3696.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0015,0.0004,0.9981
+lungscc3825.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0012,0.0007,0.9981
+lungscc3826.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0019,0.0005,0.9976
+lungscc3889.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0014,0.0006,0.998
+lungscc416.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9991,0.0005,0.0004,0.9991
+lungscc4406.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0015,0.0005,0.9979
+lungscc4407.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.001,0.0006,0.9983
+lungscc49.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9991,0.0005,0.0004,0.9991
+lungscc593.jpeg,1081,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0013,0.0007,0.9981
+lungscc1071.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0013,0.0018,0.9969
+lungscc1314.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0011,0.0015,0.9974
+lungscc164.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9943,0.0026,0.0031,0.9943
+lungscc1844.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0018,0.0031,0.9951
+lungscc336.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9948,0.0022,0.003,0.9948
+lungscc3570.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0023,0.0022,0.9955
+lungscc3872.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0011,0.0021,0.9968
+lungscc3873.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0015,0.0021,0.9963
+lungscc4228.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9938,0.0028,0.0033,0.9938
+lungscc4342.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0022,0.0028,0.9951
+lungscc4867.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9933,0.003,0.0037,0.9933
+lungscc642.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9926,0.003,0.0044,0.9926
+lungscc643.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9932,0.0026,0.0041,0.9932
+lungscc708.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.002,0.0034,0.9946
+lungscc709.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0012,0.0018,0.997
+lungscc880.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0012,0.0019,0.9969
+lungscc957.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.993,0.0028,0.0042,0.993
+lungscc96.jpeg,1093,Squamous cell carcinoma,Squamous cell carcinoma,0.9939,0.0027,0.0034,0.9939
+lungscc1586.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.002,0.0022,0.9958
+lungscc1879.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0014,0.0016,0.9971
+lungscc202.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.001,0.0015,0.9976
+lungscc2472.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0017,0.0022,0.9961
+lungscc2723.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0016,0.002,0.9965
+lungscc2773.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0021,0.0035,0.9945
+lungscc2951.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0014,0.0025,0.9961
+lungscc314.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0019,0.004,0.9941
+lungscc315.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.002,0.0027,0.9953
+lungscc3196.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0016,0.003,0.9954
+lungscc3902.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0014,0.0018,0.9967
+lungscc4146.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0016,0.0024,0.996
+lungscc4315.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0012,0.0016,0.9972
+lungscc4371.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0015,0.0021,0.9964
+lungscc441.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.0017,0.003,0.9953
+lungscc4493.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9934,0.0028,0.0038,0.9934
+lungscc504.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.002,0.0027,0.9953
+lungscc805.jpeg,1098,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0011,0.0026,0.9962
+lungscc1088.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0018,0.0013,0.997
+lungscc1148.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0013,0.0007,0.9979
+lungscc1324.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0015,0.0009,0.9976
+lungscc1856.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0015,0.001,0.9975
+lungscc1857.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0014,0.0012,0.9974
+lungscc2226.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0027,0.0013,0.996
+lungscc2629.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.002,0.0006,0.9974
+lungscc2630.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0019,0.001,0.9971
+lungscc2631.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0021,0.0009,0.997
+lungscc2753.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.0042,0.001,0.9947
+lungscc2754.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0018,0.001,0.9972
+lungscc2987.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0023,0.0007,0.997
+lungscc3283.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0017,0.0013,0.997
+lungscc3521.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0025,0.0013,0.9962
+lungscc3700.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.002,0.0008,0.9972
+lungscc3772.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.002,0.0006,0.9974
+lungscc3773.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.0014,0.0008,0.9978
+lungscc4004.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0021,0.0014,0.9965
+lungscc4296.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9932,0.0057,0.0011,0.9932
+lungscc476.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0019,0.0013,0.9967
+lungscc536.jpeg,1121,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.002,0.0012,0.9968
+lungscc1072.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0015,0.0003,0.9982
+lungscc1478.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9985,0.0012,0.0003,0.9985
+lungscc1724.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9714,0.0277,0.0009,0.9714
+lungscc2083.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0029,0.0011,0.996
+lungscc2435.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0019,0.0016,0.9965
+lungscc2436.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0047,0.0008,0.9945
+lungscc2557.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0019,0.0005,0.9975
+lungscc2558.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0027,0.0011,0.9962
+lungscc2919.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9987,0.0009,0.0004,0.9987
+lungscc2920.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0042,0.0003,0.9955
+lungscc2972.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0028,0.0007,0.9965
+lungscc3220.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0049,0.0006,0.9945
+lungscc3571.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0019,0.0016,0.9965
+lungscc4568.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.004,0.0009,0.9951
+lungscc464.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9992,0.0005,0.0003,0.9992
+lungscc4739.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0013,0.0005,0.9982
+lungscc4921.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.9875,0.012,0.0005,0.9875
+lungscc765.jpeg,1125,Squamous cell carcinoma,Squamous cell carcinoma,0.8298,0.1676,0.0026,0.8298
+lungscc1073.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.0009,0.0008,0.9983
+lungscc1133.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0019,0.0012,0.9968
+lungscc1134.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0021,0.0012,0.9967
+lungscc1199.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9988,0.0005,0.0007,0.9988
+lungscc1428.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9984,0.0007,0.0009,0.9984
+lungscc1663.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0016,0.0011,0.9973
+lungscc1845.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9987,0.0005,0.0007,0.9987
+lungscc1909.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0022,0.0011,0.9967
+lungscc1910.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0016,0.0014,0.997
+lungscc1970.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9986,0.0007,0.0007,0.9986
+lungscc2206.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9987,0.0005,0.0007,0.9987
+lungscc2743.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0013,0.0014,0.9974
+lungscc2798.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0025,0.0013,0.9963
+lungscc2799.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9991,0.0003,0.0006,0.9991
+lungscc3092.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0018,0.0015,0.9967
+lungscc3221.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9988,0.0004,0.0008,0.9988
+lungscc3271.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0011,0.0008,0.9981
+lungscc337.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.0009,0.0007,0.9983
+lungscc3506.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0013,0.0014,0.9974
+lungscc3572.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0021,0.0012,0.9967
+lungscc3750.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.999,0.0006,0.0005,0.999
+lungscc4740.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9992,0.0003,0.0004,0.9992
+lungscc883.jpeg,1137,Squamous cell carcinoma,Squamous cell carcinoma,0.9985,0.0007,0.0007,0.9985
+lungscc1244.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0019,0.0021,0.996
+lungscc1422.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0023,0.0028,0.9949
+lungscc1525.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0014,0.0015,0.9971
+lungscc1898.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0018,0.0014,0.9968
+lungscc2015.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.001,0.0017,0.9973
+lungscc2069.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0008,0.0018,0.9974
+lungscc2487.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.002,0.002,0.996
+lungscc2789.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0009,0.0017,0.9974
+lungscc2908.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0017,0.0019,0.9964
+lungscc323.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0016,0.001,0.9974
+lungscc3390.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0021,0.0019,0.996
+lungscc3439.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0018,0.0018,0.9965
+lungscc3741.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0024,0.0026,0.9951
+lungscc392.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0019,0.0023,0.9957
+lungscc4165.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0014,0.0014,0.9972
+lungscc4555.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0007,0.0016,0.9977
+lungscc4788.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9953,0.0023,0.0024,0.9953
+lungscc4914.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0012,0.0015,0.9973
+lungscc523.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0012,0.0012,0.9976
+lungscc950.jpeg,1138,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0019,0.0023,0.9957
+lungscc1062.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0029,0.0015,0.9957
+lungscc1414.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0025,0.0016,0.9959
+lungscc1466.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9934,0.0047,0.002,0.9934
+lungscc211.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0027,0.0016,0.9957
+lungscc2124.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0011,0.0013,0.9976
+lungscc2303.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0022,0.0016,0.9963
+lungscc2304.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9984,0.0008,0.0008,0.9984
+lungscc2735.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.0007,0.0009,0.9983
+lungscc3082.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0012,0.0018,0.997
+lungscc3436.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9939,0.0048,0.0013,0.9939
+lungscc3677.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0012,0.0013,0.9975
+lungscc4212.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0016,0.001,0.9973
+lungscc4331.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0029,0.0015,0.9957
+lungscc453.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0036,0.0014,0.995
+lungscc5.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9983,0.0007,0.001,0.9983
+lungscc515.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0036,0.0018,0.9945
+lungscc686.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0011,0.001,0.9979
+lungscc687.jpeg,1144,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0011,0.0012,0.9976
+lungscc1000.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0032,0.0022,0.9945
+lungscc1122.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0019,0.0022,0.9959
+lungscc1303.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0012,0.0022,0.9966
+lungscc1595.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0017,0.0024,0.9959
+lungscc1652.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.001,0.001,0.998
+lungscc2066.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9936,0.0027,0.0036,0.9936
+lungscc2188.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0017,0.0025,0.9958
+lungscc266.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.001,0.0016,0.9974
+lungscc267.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9956,0.0018,0.0025,0.9956
+lungscc2674.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.0008,0.0014,0.9978
+lungscc2783.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0016,0.0022,0.9962
+lungscc2784.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0016,0.0025,0.9959
+lungscc3386.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0014,0.0013,0.9973
+lungscc3560.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0018,0.002,0.9962
+lungscc3736.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9943,0.0043,0.0014,0.9943
+lungscc4330.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0014,0.0016,0.997
+lungscc4677.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0028,0.0015,0.9957
+lungscc999.jpeg,1149,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0029,0.0013,0.9957
+lungscc1167.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.0014,0.0006,0.998
+lungscc1284.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.0032,0.0026,0.9942
+lungscc129.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0018,0.0022,0.996
+lungscc1395.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0033,0.0023,0.9944
+lungscc1396.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0019,0.001,0.9971
+lungscc1692.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0021,0.0012,0.9967
+lungscc2170.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.994,0.0036,0.0024,0.994
+lungscc2466.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0024,0.0014,0.9962
+lungscc250.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0031,0.0026,0.9944
+lungscc2655.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0025,0.0016,0.9958
+lungscc3068.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0016,0.001,0.9973
+lungscc3368.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0031,0.0019,0.9949
+lungscc4077.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0025,0.0016,0.9958
+lungscc4486.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0027,0.0028,0.9944
+lungscc4832.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9936,0.0036,0.0028,0.9936
+lungscc68.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0019,0.0012,0.9969
+lungscc69.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0023,0.0015,0.9962
+lungscc798.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0019,0.0014,0.9967
+lungscc857.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0028,0.0031,0.9941
+lungscc858.jpeg,1157,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0017,0.0009,0.9974
+lungscc216.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0012,0.0009,0.9979
+lungscc217.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0017,0.0016,0.9967
+lungscc2370.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0016,0.0014,0.997
+lungscc2550.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0016,0.0018,0.9966
+lungscc2682.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0014,0.0014,0.9972
+lungscc272.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0019,0.0021,0.996
+lungscc3624.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9939,0.0024,0.0037,0.9939
+lungscc3681.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.0025,0.0028,0.9947
+lungscc3867.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0015,0.0017,0.9968
+lungscc391.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0019,0.0013,0.9968
+lungscc4102.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0017,0.0015,0.9968
+lungscc4164.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9937,0.0027,0.0036,0.9937
+lungscc4276.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0021,0.0025,0.9954
+lungscc4336.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.0025,0.0028,0.9947
+lungscc4392.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0017,0.0016,0.9967
+lungscc4734.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0015,0.0011,0.9974
+lungscc4787.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0018,0.0023,0.9959
+lungscc522.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0018,0.0023,0.9959
+lungscc693.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0016,0.0014,0.997
+lungscc89.jpeg,1158,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0009,0.0009,0.9982
+lungscc1582.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0017,0.0018,0.9965
+lungscc1632.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0019,0.0021,0.996
+lungscc1697.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0026,0.0021,0.9954
+lungscc1698.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0012,0.0015,0.9973
+lungscc1755.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0016,0.0009,0.9974
+lungscc1997.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0012,0.0014,0.9974
+lungscc2053.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0021,0.0021,0.9958
+lungscc2237.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0022,0.0018,0.9959
+lungscc2355.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0025,0.0023,0.9951
+lungscc3137.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0026,0.0021,0.9954
+lungscc3427.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0022,0.0018,0.9959
+lungscc3847.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0016,0.0019,0.9965
+lungscc4658.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9988,0.0005,0.0008,0.9988
+lungscc4773.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0042,0.0013,0.9945
+lungscc4953.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0011,0.0015,0.9975
+lungscc801.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0019,0.0023,0.9958
+lungscc928.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0015,0.0016,0.9969
+lungscc929.jpeg,1160,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0012,0.0015,0.9973
+lungscc1164.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9956,0.002,0.0024,0.9956
+lungscc1165.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9972,0.0017,0.0011,0.9972
+lungscc1341.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0023,0.0015,0.9963
+lungscc1457.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0028,0.0021,0.9951
+lungscc1458.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0025,0.0013,0.9962
+lungscc1574.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0019,0.0013,0.9968
+lungscc193.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9974,0.0016,0.001,0.9974
+lungscc2400.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9965,0.0022,0.0013,0.9965
+lungscc2588.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0027,0.0016,0.9958
+lungscc2653.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0022,0.0015,0.9962
+lungscc3067.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0021,0.0013,0.9966
+lungscc307.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0024,0.0015,0.9961
+lungscc3308.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0019,0.0013,0.9968
+lungscc3603.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.0014,0.0009,0.9977
+lungscc3955.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.0028,0.0027,0.9946
+lungscc3956.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9952,0.0027,0.0022,0.9952
+lungscc4019.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0015,0.0012,0.9973
+lungscc4139.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0019,0.0013,0.9968
+lungscc4600.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0019,0.001,0.9971
+lungscc619.jpeg,1165,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0027,0.0016,0.9958
+lungscc1125.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0015,0.0024,0.9961
+lungscc1305.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0019,0.0024,0.9957
+lungscc1469.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0016,0.0021,0.9963
+lungscc1599.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.002,0.0032,0.9947
+lungscc1766.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.0026,0.0033,0.9942
+lungscc1958.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0012,0.0021,0.9967
+lungscc2129.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.0032,0.0025,0.9942
+lungscc268.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.0017,0.0024,0.9959
+lungscc3205.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9964,0.0015,0.0021,0.9964
+lungscc3389.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9934,0.0025,0.004,0.9934
+lungscc3500.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.0023,0.003,0.9946
+lungscc3622.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0012,0.0018,0.997
+lungscc3623.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9945,0.0021,0.0035,0.9945
+lungscc3679.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.0023,0.003,0.9946
+lungscc3680.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9927,0.0026,0.0047,0.9927
+lungscc3738.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0016,0.0021,0.9963
+lungscc38.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0017,0.0033,0.995
+lungscc4099.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9931,0.0029,0.004,0.9931
+lungscc4333.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0016,0.0021,0.9963
+lungscc4334.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9951,0.0019,0.003,0.9951
+lungscc4335.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0019,0.0028,0.9954
+lungscc4443.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.0023,0.003,0.9946
+lungscc456.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0017,0.0029,0.9954
+lungscc4730.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9958,0.0016,0.0026,0.9958
+lungscc4859.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0025,0.0025,0.995
+lungscc690.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.9937,0.0044,0.002,0.9937
+lungscc88.jpeg,1168,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0012,0.0018,0.997
+lungscc1713.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9932,0.0027,0.0041,0.9932
+lungscc1830.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0018,0.004,0.9941
+lungscc1831.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9928,0.0026,0.0046,0.9928
+lungscc2065.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0012,0.0019,0.9969
+lungscc2251.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9963,0.0021,0.0015,0.9963
+lungscc2252.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0012,0.0017,0.9971
+lungscc2422.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0015,0.001,0.9975
+lungscc2604.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9948,0.002,0.0033,0.9948
+lungscc2734.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.0007,0.0014,0.9978
+lungscc3331.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0021,0.0035,0.9944
+lungscc388.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0018,0.0028,0.9954
+lungscc817.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0016,0.0023,0.996
+lungscc875.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9956,0.002,0.0024,0.9956
+lungscc997.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.002,0.0026,0.9954
+lungscc998.jpeg,1175,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0019,0.0032,0.9949
+lungscc1533.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9948,0.0033,0.002,0.9948
+lungscc1603.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0027,0.0016,0.9957
+lungscc1967.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9885,0.0096,0.0019,0.9885
+lungscc1968.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9936,0.0053,0.0011,0.9936
+lungscc2199.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9922,0.0066,0.0013,0.9922
+lungscc2311.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0017,0.0013,0.997
+lungscc2431.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9737,0.0236,0.0027,0.9737
+lungscc2616.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9736,0.0226,0.0039,0.9736
+lungscc2791.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9838,0.014,0.0022,0.9838
+lungscc3629.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9736,0.0226,0.0039,0.9736
+lungscc3869.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0016,0.0016,0.9969
+lungscc4103.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9887,0.0088,0.0025,0.9887
+lungscc4226.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9933,0.0044,0.0023,0.9933
+lungscc4400.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9812,0.0163,0.0024,0.9812
+lungscc4452.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9712,0.0258,0.003,0.9712
+lungscc4560.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9916,0.0062,0.0022,0.9916
+lungscc462.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9777,0.0187,0.0036,0.9777
+lungscc4683.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.979,0.0183,0.0027,0.979
+lungscc4918.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.992,0.0061,0.0019,0.992
+lungscc763.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0027,0.0016,0.9957
+lungscc825.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9895,0.0072,0.0033,0.9895
+lungscc953.jpeg,1176,Squamous cell carcinoma,Squamous cell carcinoma,0.9825,0.0147,0.0028,0.9825
+lungscc1036.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.994,0.0027,0.0033,0.994
+lungscc1220.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0022,0.0028,0.995
+lungscc1628.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0011,0.002,0.997
+lungscc1688.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0011,0.0014,0.9975
+lungscc191.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9921,0.0037,0.0042,0.9921
+lungscc2346.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0013,0.0017,0.9971
+lungscc2822.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0023,0.0035,0.9941
+lungscc4251.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0016,0.0018,0.9967
+lungscc432.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.994,0.0028,0.0033,0.994
+lungscc4484.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9971,0.0013,0.0017,0.9971
+lungscc4709.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0016,0.0025,0.996
+lungscc4766.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0016,0.0027,0.9957
+lungscc615.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0026,0.0033,0.9941
+lungscc737.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.0014,0.0026,0.996
+lungscc982.jpeg,1183,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0013,0.0021,0.9966
+lungscc1010.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.986,0.0114,0.0026,0.986
+lungscc1535.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9955,0.0025,0.002,0.9955
+lungscc1775.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9941,0.0038,0.0021,0.9941
+lungscc2021.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0029,0.0021,0.995
+lungscc2618.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0029,0.0023,0.9949
+lungscc2619.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0015,0.0015,0.997
+lungscc2688.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.8406,0.1544,0.005,0.8406
+lungscc2792.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9933,0.0049,0.0018,0.9933
+lungscc2848.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9949,0.0035,0.0016,0.9949
+lungscc3219.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9973,0.0017,0.001,0.9973
+lungscc3270.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9926,0.0061,0.0013,0.9926
+lungscc3690.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.001,0.001,0.998
+lungscc3748.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9917,0.0064,0.0019,0.9917
+lungscc3871.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9144,0.0816,0.0039,0.9144
+lungscc3927.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9938,0.0034,0.0028,0.9938
+lungscc4509.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.954,0.0428,0.0032,0.954
+lungscc4564.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9913,0.0067,0.002,0.9913
+lungscc4565.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9938,0.0034,0.0028,0.9938
+lungscc4865.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9947,0.0037,0.0016,0.9947
+lungscc4973.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9931,0.0051,0.0018,0.9931
+lungscc4974.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9942,0.0034,0.0024,0.9942
+lungscc579.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9956,0.0032,0.0012,0.9956
+lungscc703.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.995,0.0037,0.0012,0.995
+lungscc956.jpeg,1186,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.0038,0.0016,0.9946
+lungscc1101.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9989,0.0007,0.0005,0.9989
+lungscc1747.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0042,0.0004,0.9954
+lungscc2165.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9989,0.0008,0.0003,0.9989
+lungscc2285.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9189,0.0798,0.0013,0.9189
+lungscc2345.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9987,0.0011,0.0002,0.9987
+lungscc3124.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9434,0.0555,0.0011,0.9434
+lungscc3186.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9851,0.014,0.001,0.9851
+lungscc3785.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9783,0.0204,0.0013,0.9783
+lungscc4135.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9985,0.001,0.0005,0.9985
+lungscc4308.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9987,0.001,0.0003,0.9987
+lungscc4542.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0014,0.0007,0.9979
+lungscc4652.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9989,0.0005,0.0005,0.9989
+lungscc736.jpeg,1216,Squamous cell carcinoma,Squamous cell carcinoma,0.9201,0.0791,0.0008,0.9201
+lungscc1354.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0021,0.001,0.9969
+lungscc1465.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0021,0.0005,0.9975
+lungscc1712.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9946,0.0046,0.0008,0.9946
+lungscc1890.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9938,0.0048,0.0014,0.9938
+lungscc2005.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0022,0.0008,0.997
+lungscc2299.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9975,0.0017,0.0008,0.9975
+lungscc2898.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0025,0.0009,0.9967
+lungscc3495.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9976,0.0016,0.0008,0.9976
+lungscc4154.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9961,0.0029,0.001,0.9961
+lungscc4379.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0025,0.0007,0.9969
+lungscc4724.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0021,0.001,0.9969
+lungscc4854.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9969,0.0021,0.001,0.9969
+lungscc813.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0029,0.0014,0.9957
+lungscc940.jpeg,1217,Squamous cell carcinoma,Squamous cell carcinoma,0.9968,0.0026,0.0006,0.9968
+lungscc1025.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9195,0.078,0.0024,0.9195
+lungscc1207.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9915,0.0064,0.0022,0.9915
+lungscc180.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9944,0.0038,0.0018,0.9944
+lungscc2097.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9902,0.0067,0.0031,0.9902
+lungscc2455.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.997,0.0019,0.0011,0.997
+lungscc2512.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9959,0.002,0.002,0.9959
+lungscc2868.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9738,0.0235,0.0027,0.9738
+lungscc2931.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9751,0.0233,0.0016,0.9751
+lungscc3776.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9664,0.0315,0.0021,0.9664
+lungscc3832.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.996,0.002,0.002,0.996
+lungscc4057.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9962,0.0025,0.0013,0.9962
+lungscc4182.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9926,0.0059,0.0015,0.9926
+lungscc4528.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.968,0.0293,0.0027,0.968
+lungscc4935.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9925,0.0055,0.002,0.9925
+lungscc4988.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.947,0.0509,0.0022,0.947
+lungscc4989.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9934,0.0051,0.0015,0.9934
+lungscc4990.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9808,0.016,0.0032,0.9808
+lungscc657.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9957,0.0028,0.0015,0.9957
+lungscc902.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9638,0.0346,0.0016,0.9638
+lungscc968.jpeg,1223,Squamous cell carcinoma,Squamous cell carcinoma,0.9954,0.0028,0.0018,0.9954
+lungscc1408.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9977,0.001,0.0012,0.9977
+lungscc1588.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9982,0.0007,0.001,0.9982
+lungscc1822.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9991,0.0004,0.0005,0.9991
+lungscc2121.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9979,0.0008,0.0013,0.9979
+lungscc2417.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.001,0.0009,0.9981
+lungscc2476.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9967,0.0013,0.002,0.9967
+lungscc3018.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9986,0.0004,0.0009,0.9986
+lungscc3325.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9981,0.0007,0.0011,0.9981
+lungscc3555.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9988,0.0004,0.0008,0.9988
+lungscc3613.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9987,0.0005,0.0008,0.9987
+lungscc3669.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9966,0.0015,0.0019,0.9966
+lungscc4149.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.998,0.001,0.001,0.998
+lungscc4499.jpeg,1234,Squamous cell carcinoma,Squamous cell carcinoma,0.9978,0.001,0.0012,0.9978

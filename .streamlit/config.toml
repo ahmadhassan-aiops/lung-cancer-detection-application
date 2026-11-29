@@ -1,0 +1,17 @@
+[server]
+headless = true
+maxUploadSize = 8
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#3b2c74"
+backgroundColor = "#f4f2f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1e1b2b"
+font = "sans serif"
